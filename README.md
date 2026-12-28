@@ -15,7 +15,6 @@
 | `scripts/collect.py` | 수집 스크립트 (Python 3 표준 라이브러리만 사용) |
 | `scripts/changed.py` | `content_hash`가 바뀐 날에만 커밋하기 위한 비교 스크립트 |
 | `.github/workflows/collect.yml` | 매일 07:45 KST 자동 실행 + 수동 실행(`workflow_dispatch`) |
-| `workflow/collect.yml` | 위 워크플로 파일의 복사본 (GitHub 웹 UI에서 `.github/workflows/collect.yml`로 옮겨 커밋할 때 사용) |
 
 수동 실행:
 
