@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28T15:32:06+09:00",
+ "updated_at": "2026-12-28T15:37:26+09:00",
  "date": "2026-12-28",
- "content_hash": "bef131df465dc4378dba2e0dedac02c31d8222cebfc9177907ed368cf69f700c",
+ "content_hash": "5535a981ab8eb2613b9af4f3ae27793f16e88db151d2b65336b4896c4d0ade5c",
  "rewards": [
   {
    "id": "r101",
@@ -463,227 +463,815 @@
  "quiz": [
   {
    "id": "q1",
-   "app": "캐시닥·타임스프레드·지니어트",
-   "quiz": "리비힐 전상품 10% 추가할인 — 엑소좀 앰플 자사몰 판매 랭킹 ㅇ위? (힌트: 숫자)",
-   "answer": "1",
-   "factor": 0.7
+   "app": "캐시워크 돈버는퀴즈",
+   "quiz": "일양약품 바나바리프 선착순 한정 특가 — 캐시딜에서 일양약품 바나바리프를 단 하루! 단 OOOO개만 선착순 한정으로 특가를 진행합니다. 바나바는 식후 혈당 상승 억제에 도움을 줄 수 있는 코로솔산을 함유한 건강기능식품입니다. 빈칸에 들어갈 알맞은 숫자는 무엇일까요?",
+   "answer": "1000",
+   "factor": 1.0
   },
   {
    "id": "q2",
-   "app": "캐시닥·타임스프레드·지니어트",
-   "quiz": "리비힐 엑소좀 앰플 — 피부 노화 걱정에 찾는 ㅇㅇㅇ 제품? (초성: ㄱㅇㅇ)",
-   "answer": "고영양",
-   "factor": 0.7
+   "app": "캐시워크 돈버는퀴즈",
+   "quiz": "원씽 유기농 호호바오일50ml 가 캐시딜 단독 할인으로 15,500원+(100명 한정-미니병풀미스트 증정)+무료배송 으로 진행됩니다. 원씽 유기농 호호바 오일은 100% 천연 호호바 오일로, 보습/OO을 주어 피부를 매끈하게 만들어줍니다. 그리고 사람의 피지와 흡사한 분자 구조로 유수분 밸런스 조절에 탁월합니다. 여기서 OO은 무엇일까요?(힌트 : ㅇㅇ",
+   "answer": "영양",
+   "factor": 1.0
   },
   {
    "id": "q3",
-   "app": "캐시닥·타임스프레드·지니어트",
-   "quiz": "리비힐 엑소좀 앰플 — 럭셔리 ㅇㅇㅇ가 가능한 제품? (초성: ㅎㅋㅇ)",
-   "answer": "홈케어",
-   "factor": 0.7
+   "app": "캐시워크 돈버는퀴즈",
+   "quiz": "멜라듀스 기미크림 — 노화의 상징인 기미잡티, 새해에 삭제해보실 분~! 이번주만 멜라듀스 고기능성 미백크림을 개당 24,000원 인터넷 최저가에 구매하실 수 있습니다🤩 그렇다면 왜 멜라듀스 크림이 필요할까요? 앰플은 채우고, 크림은 지킵니다. 멜라듀스 크림으로 피부 ㅇㅇ 케어까지 함께💛 미백 관리를 끝까지 케어해보세요. 빈칸에 들어갈 단어는 무엇일까요?",
+   "answer": "장벽",
+   "factor": 1.0
   },
   {
    "id": "q4",
-   "app": "캐시닥·타임스프레드·지니어트",
-   "quiz": "소휘 샐러드 구미 — 진짜 야채 6.9배 농축, OO원료로 90%? (힌트: ㅎㅅ)",
+   "app": "캐시워크 돈버는퀴즈",
+   "quiz": "추워서 더 챙기기 싫은 야채, 억지로 먹는것도 억울한데 심지어 비싸다구요? 샐러드 한그릇 값으로 한달 내내 맛있게 챙겨드릴게요!🧡소휘 샐러드 구미🧡 다가오는 새해엔 1알 400원으로 가볍게 관리 시작하세요! 진짜 야채 6.9배 찐하게 농축해 OO원료로 90% 꽉-채운 상큼쫀득 구미 1알! 여기서 OO은? (힌트 : ㅎㅅ)",
    "answer": "핵심",
-   "factor": 0.7
+   "factor": 1.0
   },
   {
    "id": "q5",
-   "app": "캐시닥·타임스프레드·지니어트",
-   "quiz": "소휘 샐러드 구미 — 핵심OO로 90% 꽉 채운 구미? (힌트: ㅇㄹ)",
+   "app": "캐시워크 돈버는퀴즈",
+   "quiz": "추워서 더 챙기기 싫은 야채, 억지로 먹는것도 억울한데 심지어 비싸다구요? 샐러드 한그릇 값으로 한달 내내 맛있게 챙겨드릴게요!🧡소휘 샐러드 구미🧡 다가오는 새해엔 1알 400원으로 가볍게 관리 시작하세요! 진짜 야채 6.9배 찐하게 농축해 핵심OO로 90% 꽉-채운 상큼쫀득 구미 1알! 여기서 OO은? (힌트 : ㅇㄹ)",
    "answer": "원료",
-   "factor": 0.7
+   "factor": 1.0
   },
   {
    "id": "q6",
-   "app": "캐시닥·타임스프레드·지니어트",
-   "quiz": "소휘 샐러드 구미 — 진짜 OO 6.9배 농축, 핵심원료로 90%? (힌트: ㅇㅊ)",
+   "app": "캐시워크 돈버는퀴즈",
+   "quiz": "추워서 더 챙기기 싫은 야채, 억지로 먹는것도 억울한데 심지어 비싸다구요? 샐러드 한그릇 값으로 한달 내내 맛있게 챙겨드릴게요!🧡소휘 샐러드 구미🧡 다가오는 새해엔 1알 400원으로 가볍게 관리 시작하세요! 진짜 OO 6.9배 찐하게 농축해 핵심원료로 90% 꽉-채운 상큼쫀득 구미 1알! 여기서 OO은? (힌트 : ㅇㅊ)",
    "answer": "야채",
-   "factor": 0.7
+   "factor": 1.0
   },
   {
    "id": "q7",
-   "app": "OK캐쉬백 오퀴즈",
-   "quiz": "오전 11시 나비엔매직 — '12월 연ㅁ 특가' 빈칸 글자",
-   "answer": "말",
+   "app": "캐시워크 돈버는퀴즈",
+   "quiz": "추워서 더 챙기기 싫은 야채, 억지로 먹는것도 억울한데 심지어 비싸다구요? 샐러드 한그릇 값으로 한달 내내 맛있게 챙겨드릴게요!🧡소휘 샐러드 구미🧡 다가오는 새해엔 1알 400원으로 가볍게 관리 시작하세요! 진짜 야채 6.9배 찐하게 농축해 핵심원료로 OO% 꽉-채운 상큼쫀득 구미 1알! 여기서 OO은? (힌트 : 숫자)",
+   "answer": "90",
    "factor": 1.0
   },
   {
    "id": "q8",
-   "app": "신한 슈퍼SOL 쏠퀴즈(쏠야구)",
-   "quiz": "일본 프로야구 센트럴리그 소속 구단이 아닌 곳은?",
-   "answer": "닛폰햄 파이터스",
+   "app": "카카오페이 퀴즈타임",
+   "quiz": "카카오페이 퀴즈타임 오전 10시 — 연말정산 준비는 OOOO 기부로!",
+   "answer": "고향사랑",
    "factor": 1.0
   },
   {
    "id": "q9",
-   "app": "신한 SOL페이 퀴즈팡팡",
-   "quiz": "고향사랑기부 10만원 기부 시 받는 마이신한포인트는?",
-   "answer": "2만P",
-   "factor": 1.0
+   "app": "캐시닥·타임스프레드·지니어트 용돈퀴즈",
+   "quiz": "리비힐 전상품 𝟏𝟎% 추가할인 쿠폰받을거양! — 전국 40개 이상 전문기관 입점 브랜드 리비힐의 엑소좀 앰플은 자사몰 판매 랭킹 ㅇ위를 자랑하는 제품입니다. ㅇ은 무엇일까요? (힌트 : 숫자)",
+   "answer": "1",
+   "factor": 0.7
   },
   {
    "id": "q10",
-   "app": "신한 슈퍼SOL 출석퀴즈",
-   "quiz": "신한SOL페이 쇼핑혜택으로 네이버스토어에서 결제하면 제공되는 추가 혜택은?",
+   "app": "캐시닥·타임스프레드·지니어트 용돈퀴즈",
+   "quiz": "리비힐 전상품 𝟏𝟎% 추가할인 쿠폰받을거양! — 리비힐 엑소좀 앰플은 슬슬 피부 노화 걱정이 되어 ㅇㅇㅇ 제품을 찾고 있는 분, 피부 개선 및 안티에이징에 관심이 많은 분들에게 추천합니다. ㅇㅇㅇ은 무엇일까요? (초성 : ㄱㅇㅇ)",
+   "answer": "고영양",
+   "factor": 0.7
+  },
+  {
+   "id": "q11",
+   "app": "캐시닥·타임스프레드·지니어트 용돈퀴즈",
+   "quiz": "리비힐 전상품 𝟏𝟎% 추가할인 쿠폰받을거양! — 리비힐 엑소좀 앰플은 엑소좀 핵심 성분을 앰플 한 병에 그대로 담아 럭셔리 ㅇㅇㅇ가 가능한 제품입니다. ㅇㅇㅇ는 무엇일까요? (초성 : ㅎㅋㅇ)",
+   "answer": "홈케어",
+   "factor": 0.7
+  },
+  {
+   "id": "q12",
+   "app": "캐시닥·타임스프레드·지니어트 용돈퀴즈",
+   "quiz": "[가성비식단] 샐러드 한그릇 값으로한달 내내 먹어요 — 추워서 더 챙기기 싫은 야채, 억지로 먹는것도 억울한데 심지어 비싸다구요? 샐러드 한그릇 값으로 한달 내내 맛있게 챙겨드릴게요!🧡소휘 샐러드 구미🧡 다가오는 새해엔 1알 400원으로 가볍게 관리 시작하세요! 진짜 야채 6.9배 찐하게 농축해 OO원료로 90% 꽉-채운 상큼쫀득 구미 1알! 여기서 OO…",
+   "answer": "핵심",
+   "factor": 0.7
+  },
+  {
+   "id": "q13",
+   "app": "캐시닥·타임스프레드·지니어트 용돈퀴즈",
+   "quiz": "[가성비식단] 샐러드 한그릇 값으로한달 내내 먹어요 — 추워서 더 챙기기 싫은 야채, 억지로 먹는것도 억울한데 심지어 비싸다구요? 샐러드 한그릇 값으로 한달 내내 맛있게 챙겨드릴게요!🧡소휘 샐러드 구미🧡 다가오는 새해엔 1알 400원으로 가볍게 관리 시작하세요! 진짜 야채 6.9배 찐하게 농축해 핵심OO로 90% 꽉-채운 상큼쫀득 구미 1알! 여기서 OO…",
+   "answer": "원료",
+   "factor": 0.7
+  },
+  {
+   "id": "q14",
+   "app": "캐시닥·타임스프레드·지니어트 용돈퀴즈",
+   "quiz": "[가성비식단] 샐러드 한그릇 값으로한달 내내 먹어요 — 추워서 더 챙기기 싫은 야채, 억지로 먹는것도 억울한데 심지어 비싸다구요? 샐러드 한그릇 값으로 한달 내내 맛있게 챙겨드릴게요!🧡소휘 샐러드 구미🧡 다가오는 새해엔 1알 400원으로 가볍게 관리 시작하세요! 진짜 OO 6.9배 찐하게 농축해 핵심원료로 90% 꽉-채운 상큼쫀득 구미 1알! 여기서 OO…",
+   "answer": "야채",
+   "factor": 0.7
+  },
+  {
+   "id": "q15",
+   "app": "신한 쏠퀴즈·쏠야구 퀴즈",
+   "quiz": "신한 슈퍼SOL 출석퀴즈 — 네이버스토어 똑똑하게 쇼핑하세요! 신한SOL페이 쇼핑혜택을 통해 네이버스토어에서 결제하면 제공되는 추가 혜택은?",
    "answer": "결제금액의 1% 포인트 적립",
    "factor": 1.0
   },
   {
-   "id": "q11",
-   "app": "KB스타뱅킹 스타퀴즈",
-   "quiz": "사람처럼 움직이는 로봇을 무엇이라고 할까요?",
-   "answer": "휴머노이드",
+   "id": "q16",
+   "app": "신한 쏠퀴즈·쏠야구 퀴즈",
+   "quiz": "신한은행 쏠퀴즈 — 일본 프로야구 센트럴리그 소속 구단이 아닌 곳은 어디일까요?",
+   "answer": "닛폰햄 파이터스",
    "factor": 1.0
   },
   {
-   "id": "q12",
-   "app": "KB스타뱅킹 한국사 매일퀴즈",
-   "quiz": "청산리 전투에 관한 설명 — 맞으면 O, 틀리면 X",
+   "id": "q17",
+   "app": "신한 쏠퀴즈·쏠야구 퀴즈",
+   "quiz": "신한카드 퀴즈팡팡 — 신한 SOL페이 고향사랑기부에서 전남 광주 남구에 10만원을 기부하면 받을 수 있는 마이신한포인트는 얼마일까요?",
+   "answer": "2만P",
+   "factor": 1.0
+  },
+  {
+   "id": "q18",
+   "app": "카카오뱅크 AI 퀴즈",
+   "quiz": "카카오뱅크 AI 이모지 퀴즈 낮 12시 문제",
+   "answer": "명세서",
+   "factor": 1.0
+  },
+  {
+   "id": "q19",
+   "app": "카카오뱅크 AI 퀴즈",
+   "quiz": "카카오뱅크 OX 퀴즈 — Apple Pay로 결제한 건은 실물 카드를 가져가도 취소할 수 있다.",
+   "answer": "X",
+   "factor": 1.0
+  },
+  {
+   "id": "q20",
+   "app": "카카오뱅크 AI 퀴즈",
+   "quiz": "카카오뱅크 AI 이모지 퀴즈 오전 8시 문제",
+   "answer": "플랫폼",
+   "factor": 1.0
+  },
+  {
+   "id": "q21",
+   "app": "모니모 모니스쿨·오늘의 영어",
+   "quiz": "모니모 영어챌린지 — 전 당신에게 푹 빠졌어요.",
+   "answer": "① really / into ② thing / you ③ not / that",
+   "factor": 1.0
+  },
+  {
+   "id": "q22",
+   "app": "나만의닥터 건강퀴즈",
+   "quiz": "나만의닥터 건강퀴즈 — 심하게 기침만 해도 갈비뼈에 금이 갈 수 있다",
    "answer": "O",
    "factor": 1.0
   },
   {
-   "id": "q13",
-   "app": "KB Pay 오늘의 퀴즈",
-   "quiz": "KB스타뱅킹에서 재미로 즐길 수 있는 운세 서비스의 이름은?",
+   "id": "q23",
+   "app": "OK캐쉬백 오퀴즈",
+   "quiz": "나비엔매직 최대혜택가 나비엔매직BEST제품 — 12월 연ㅁ 특가 나비엔 매직 라이브 라이브 중 구매 시 1구 인덕션 증정 이벤트! 요리시간 절반으로 똑똑한 나비엔 매직 주방템! 스타 셰프 에드워드리가 제안하는 쾌적하고 스마트한 주방 나비엔 매직 BEST 제품! 나비엔 매직 전기레인지 인덕션, 멀티 광파오븐, 전자레인지 까지! 최대 혜택을 나비엔 매직 라이…",
+   "answer": "말",
+   "factor": 1.0
+  },
+  {
+   "id": "q24",
+   "app": "KB Pay 퀴즈",
+   "quiz": "KB Pay 오늘의 퀴즈 — 2027년 나의 운세가 궁금하다면? 'KB스타뱅킹'에서 재미로 즐길 수 있는 운세서비스의 이름은 무엇일까요?",
    "answer": "운세상점",
    "factor": 1.0
   },
   {
-   "id": "q14",
-   "app": "하나원큐 슬기로운 금융생활 OX",
-   "quiz": "하나원큐 놀이터에 최대 1만 리디포인트를 받을 수 있는 이벤트가 있다?",
+   "id": "q25",
+   "app": "KB Pay 퀴즈",
+   "quiz": "KB스타뱅킹 한국사 매일 퀴즈 — 다음 설명에 대한 O/X 정답으로 올바른 것은? 청산리 전투는 김좌진의 북로 군정서와 홍범도의 대한 독립군 등 독립군 연합 부대가 백운평, 어랑촌 등에서 일본군을 크게 물리친 전투이다.",
    "answer": "O",
    "factor": 1.0
   },
   {
-   "id": "q15",
-   "app": "하나원큐 축구Play 퀴즈HANA",
-   "quiz": "5골 득점하고 2골 실점했다면 득실차는?",
+   "id": "q26",
+   "app": "KB Pay 퀴즈",
+   "quiz": "KB스타뱅킹 스타퀴즈 — 사람처럼 움직이는 로봇을 무엇이라고 할까요?",
+   "answer": "휴머노이드",
+   "factor": 1.0
+  },
+  {
+   "id": "q27",
+   "app": "하나원큐 축구Play·금융생활 OX",
+   "quiz": "하나원큐 슬기로운 금융생활 OX — 하나원큐 놀이터에는 최대 1만 리디포인트를 받을 수 있는 이벤트가 있다.",
+   "answer": "O",
+   "factor": 1.0
+  },
+  {
+   "id": "q28",
+   "app": "하나원큐 축구Play·금융생활 OX",
+   "quiz": "하나원큐 축구Play 퀴즈 — 축구 경기에서 한 팀이 5골을 득점하고 2골을 실점했다면 득실차는 얼마일까요?",
    "answer": "+3",
    "factor": 1.0
   },
   {
-   "id": "q16",
-   "app": "하나원큐 트래블미션",
-   "quiz": "오늘의 OX 퀴즈 (매일 오전 갱신)",
-   "answer": "X",
+   "id": "q29",
+   "app": "케이뱅크 AI퀴즈",
+   "quiz": "케이뱅크 AI 오늘의 퀴즈 — 고객이 구매하려는 상품과 관련된 다른 상품을 함께 구매하도록 유도하는 판매 전략은?",
+   "answer": "크로스셀링",
+   "factor": 1.0
+  },
+  {
+   "id": "q30",
+   "app": "에이헬스(머니워크) 건강퀴즈",
+   "quiz": "돈버는 건강 퀴즈 — 충분한 잠은 체중 관리에도 영향을 줄 수 있다.",
+   "answer": "O",
+   "factor": 1.0
+  },
+  {
+   "id": "q31",
+   "app": "NH올원뱅크 디깅퀴즈",
+   "quiz": "NH올원뱅크 디깅퀴즈 — 같은 금액의 퇴직연금이라도 어떻게 운용하느냐에 따라 나중에 받는 금액이 달라질 수 있다.",
+   "answer": "O",
+   "factor": 1.0
+  },
+  {
+   "id": "q32",
+   "app": "닥터나우 오늘의 퀴즈",
+   "quiz": "닥터나우 오늘의 퀴즈 — 칸디다 질염은 곰팡이균이 원인이다",
+   "answer": "O",
+   "factor": 1.0
+  },
+  {
+   "id": "q33",
+   "app": "H.Point 오늘의 퀴즈",
+   "quiz": "H.Point 오늘의 퀴즈 — 화가 조르조 모란디의 작품을 더현대 서울 ALT.1에서 만나볼 수 있습니다.이번 전시에서는 모란디가 바라본 사물을 작품과 나란히 바라보고 국내 최초 공개되는 자화상까지 감상할 수 있는데요.더현대Hi에서 H.Point 통합회원이라면 특별 할인가로 입장할 수 있습니다. 입장 가격은 얼마일까요?",
+   "answer": "18,000원",
+   "factor": 1.0
+  },
+  {
+   "id": "q34",
+   "app": "비트버니 오늘의 퀴즈",
+   "quiz": "비트버니 오늘의 상식 퀴즈 — 000란, 값이 오르면 실질소득이 줄어드는 효과 탓에 오히려 수요량이 늘어나는 특수한 열등재예요.",
+   "answer": "기펜재",
+   "factor": 1.0
+  },
+  {
+   "id": "q35",
+   "app": "비트버니 오늘의 퀴즈",
+   "quiz": "비트버니 오늘의 OX 퀴즈 — 자동차세를 한 해 치를 미리 한꺼번에 내면 세금을 깎아줘요.",
+   "answer": "O",
    "factor": 1.0
   }
  ],
  "public": [
   {
    "id": "p1",
-   "title": "한국콘텐츠진흥원(KOCCA) 글로벌 게임산업 트렌드 Vol.79 만족도 조사",
-   "prize": "배달의민족 2만원권 20명 + KOCCA LED 키캡 키링 10명 [실물·확인필요]",
-   "due": "2026-12-31",
-   "url": "https://kocca.kr/global/2026_9+10/survey.html"
+   "title": "연안상식 퀴즈 이벤트",
+   "prize": "모바일 기프티콘 5,000원권(100명)",
+   "due": "2026-12-28",
+   "url": "https://coast.mof.go.kr/coastScene/event/quiz.do"
   },
   {
    "id": "p2",
-   "title": "한국콘텐츠진흥원(KOCCA) 2026년 SNS 이용 만족도 및 정책사업 체감도 조사",
-   "prize": "네이버페이 포인트 1만원권 250명",
-   "due": "2026-12-30",
-   "url": "https://form.naver.com/response/9y1ZKj5HJeS"
-  },
-  {
-   "id": "p3",
-   "title": "한국교통안전공단 <TS매거진> 2026년 하반기 만족도 조사",
-   "prize": "커피 교환권 50명 (이메일 수령·gmail 불가)",
-   "due": "2026-12-31",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSesO5I65gNsFNRFlwjDeIJex6XRyUXTjP3SfHuaXVx3AmhFxA/viewform"
-  },
-  {
-   "id": "p4",
-   "title": "한국지질자원연구원(KIGAM) e-소식지·공식 SNS 채널 만족도조사",
-   "prize": "네이버페이 모바일 기프티콘 1만원권 30명",
-   "due": "2027-01-07",
-   "url": "https://form.naver.com/response/FJ79E5yC8NY"
-  },
-  {
-   "id": "p5",
-   "title": "독립기념관 웹진 2026 Vol.442 겨울호 — 독립 타임라인을 맞혀라!",
-   "prize": "커피 기프티콘 10명",
-   "due": "2027-01-22",
-   "url": "https://form.naver.com/response/JF5JNqldAvq"
-  },
-  {
-   "id": "p6",
-   "title": "한국지역정보개발원 초성퀴즈 풀고 경품 받자 (지역정보화 152호)",
-   "prize": "도미노피자 기프트콘 6명",
-   "due": "2027-01-03",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSexYEPikhLbbbAys4K_UfFzZ0Aefb_NIMwJ9pQpbVC2iDSvAQ/viewform"
-  },
-  {
-   "id": "p7",
-   "title": "사랑의열매 12월 웹진 이모지 퀴즈",
-   "prize": "커피 기프티콘 5명",
-   "due": "2026-12-31",
-   "url": "https://nanumnews.or.kr/event/event.html"
-  },
-  {
-   "id": "p8",
-   "title": "천안흥타령관(천안박물관) 캐릭터 이름을 지어줄래?",
-   "prize": "배달상품권 2만원 2명 + 화제의 토스트 5,000원 20명",
-   "due": "2027-01-01",
-   "url": "https://form.naver.com/response/8CLfitHlb5c"
-  },
-  {
-   "id": "p9",
-   "title": "(재)영화의전당 2026년 고객만족도조사(영화)",
-   "prize": "영화의전당 영화 관람권 1인 2매 10명",
-   "due": "2026-12-31",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMjzmL66Z3vO3APTSeDnKCiEl3rDqbVsMhW_eD1CnYf5o5SQ/viewform"
-  },
-  {
-   "id": "p10",
-   "title": "(재)영화의전당 2026년 고객만족도조사(공연)",
-   "prize": "영화의전당 영화 관람권 1인 2매 10명",
-   "due": "2026-12-31",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgcLGkQFIB6QqM_PeHbMbJ-g0GcEgwdug7zZ8LlI04kPlBEg/viewform"
-  },
-  {
-   "id": "p11",
-   "title": "경기문화재단 2026 고객소통채널 이용자 만족도 조사",
-   "prize": "GS25 모바일 상품권 2,000원 300명",
+   "title": "2026 경기문화재단 고객소통채널 이용자 만족도 조사",
+   "prize": "GS25 모바일 상품권 2,000원권(300명 추첨)",
    "due": "2026-12-28",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeZEkNvsSC-AUp7UPAo_0B0KoZo0xmlur5A40WGzwvPJ0XlSg/viewform"
   },
   {
+   "id": "p3",
+   "title": "2026 생활체육포털 홈페이지 만족도조사",
+   "prize": "모바일 커피 쿠폰(50명 추첨)",
+   "due": "2026-12-28",
+   "url": "https://forms.gle/XSigYBiSt4qH7t6a8"
+  },
+  {
+   "id": "p4",
+   "title": "삼천리그룹 온라인 사보 ‘Together’ 2026년 12월호 퀴즈·설문 이벤트",
+   "prize": "메가MGC 커피 기프티콘(20명 추첨)",
+   "due": "2026-12-28",
+   "url": "http://sabo.samchully.co.kr/202612/event.php"
+  },
+  {
+   "id": "p5",
+   "title": "국가해양환경 온라인 교육센터 이용만족도·교육과정 설문조사",
+   "prize": "커피 쿠폰 90명·케이크 쿠폰 10명",
+   "due": "2026-12-29",
+   "url": "https://form.naver.com/response/AfJ4VwFUBhq"
+  },
+  {
+   "id": "p6",
+   "title": "🎅 1분이면 끝!, 씨울프에게 바란다!",
+   "prize": "편의점 3,000원권(30명)·팽창식 구명조끼(2명) 추첨 [실물·확인필요]",
+   "due": "2026-12-29",
+   "url": "https://form.naver.com/response/4uyajkjGD3r"
+  },
+  {
+   "id": "p7",
+   "title": "2026년 알기 쉬운 입법예고 만족도 조사",
+   "prize": "커피 기프티콘(10명)",
+   "due": "2026-12-29",
+   "url": "https://forms.gle/pa7EFZL894hpsiGj8"
+  },
+  {
+   "id": "p8",
+   "title": "겨울철 안전수칙 낱말 퀴즈 이벤트",
+   "prize": "메가커피 상품권(추첨·인원 미표기)",
+   "due": "2026-12-29",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtogpS8OlCVRXD0tSkSKhraArBs2tgusnXUhfwzDNZXR9e_Q/viewform"
+  },
+  {
+   "id": "p9",
+   "title": "웹진 2026년 12월호 「마음을 잇다」 발행 기념 퀴즈 이벤트",
+   "prize": "네이버포인트 1만원 교환권(50명)·편의점 모바일 5천원 상품권(100명) 추첨",
+   "due": "2026-12-30",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform"
+  },
+  {
+   "id": "p10",
+   "title": "2026 정부24 개선의견 이벤트",
+   "prize": "네이버페이 1만 원권(400명)",
+   "due": "2026-12-30",
+   "url": "https://intraplus.gov.kr/mngpor/otsd/surveyMng/srvyUrl.do?param=6d454e1b8902a98ce3a262f056e443932682f8aef8e9b22071cfa111b3d3db38:6c60e1d6e425c35b8af67a9d8dbe4949:lHdVIpeyQ1mgAUY+ndvITspRZJaiHMplLsImCR3IfHAMOfs4LUqozbvhd/9CLPalD1WoqpjxokIDjcjli6WuNA=="
+  },
+  {
+   "id": "p11",
+   "title": "2026년 SNS 이용 만족도 및 정책사업 체감도 조사",
+   "prize": "네이버페이 포인트 1만 원권(250명 추첨)",
+   "due": "2026-12-30",
+   "url": "https://form.naver.com/response/9y1ZKj5HJeS"
+  },
+  {
    "id": "p12",
-   "title": "국립특수교육원 특수교육 실태조사 데이터 활용 시스템 '명칭' 공모전",
-   "prize": "최우수 상품권 20만원 · 우수 상품권 5만원",
-   "due": "2027-01-04",
-   "url": "https://sv.nise.go.kr/AAABcA"
+   "title": "월간 「서울의회」 2026년 12월호 웹진 가로세로 낱말 퀴즈",
+   "prize": "투썸플레이스 떠먹는 아박+아메리카노(10명)",
+   "due": "2026-12-30",
+   "url": "https://webzine.smc.seoul.kr/2026/12/event.html"
   },
   {
    "id": "p13",
-   "title": "강동경희대학교병원 <FOR YOU+> 겨울호 퀴즈 이벤트",
-   "prize": "커피 기프티콘 10명",
+   "title": "모두의 AI 칭찬왕 활용 사례 공모",
+   "prize": "상품권 3만원(150건 선정)",
+   "due": "2026-12-31",
+   "url": "https://form.naver.com/response/6Fgizf0uFa7"
+  },
+  {
+   "id": "p14",
+   "title": "2026년 12월 이달의 나라사랑 퀴즈",
+   "prize": "모바일 문화상품권 5,000원(10명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://gjkimkoo.or.kr/theme/actstyle/html/sub5/01.php"
+  },
+  {
+   "id": "p15",
+   "title": "2026 코레일 베스트 서비스 국민투표",
+   "prize": "아메리카노 1잔(추첨 500명)",
+   "due": "2026-12-31",
+   "url": "https://form.naver.com/response/1sMoU0ZbSt3"
+  },
+  {
+   "id": "p16",
+   "title": "레인보우전망대 새 명칭 공모",
+   "prize": "남해사랑상품권 ‘화전’ 50만 원(최종 선정 1명)·5만 원(최종심사대상 9명)",
+   "due": "2026-12-31",
+   "url": "https://form.naver.com/response/GvI8lpEMbDA"
+  },
+  {
+   "id": "p17",
+   "title": "새 홈페이지 오픈 기념 축하 댓글 이벤트",
+   "prize": "투썸플레이스 아메리카노 모바일 쿠폰(100명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://www.aviation.or.kr/kor/51/event"
+  },
+  {
+   "id": "p18",
+   "title": "2026년 문화상품 공모전 선정작(5점) 선호도 조사",
+   "prize": "펜슬 파우치(50명 추첨) [실물·확인필요]",
+   "due": "2026-12-31",
+   "url": "https://form.naver.com/response/HGXHQpO0R8Z"
+  },
+  {
+   "id": "p19",
+   "title": "제1회 골프저널 골프 기어 어워즈 설문조사",
+   "prize": "4인 라운드권(1명)·가누다 베개(2명)·골프공 1더즌(10명)·유기농 화장품 세트(10명)·볼라이너(7명)",
+   "due": "2026-12-31",
+   "url": "https://form.naver.com/response/52EcnES4V0x"
+  },
+  {
+   "id": "p20",
+   "title": "2026년 청년 문화공간(대학본부 앞 녹지공간) 이용 만족도 조사",
+   "prize": "커피 쿠폰(40명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://form.naver.com/response/D25PZOD6WD3"
+  },
+  {
+   "id": "p21",
+   "title": "국민추천제 홍보문구 만들기 이벤트 — 첫 문장 공모",
+   "prize": "커피 쿠폰 1만원 상당(165명)+최우수 2점 10만원·우수 3점 5만원",
+   "due": "2026-12-31",
+   "url": "https://form.naver.com/response/8KdmBcTRjYg"
+  },
+  {
+   "id": "p22",
+   "title": "공공자전거 ‘광명이’ 이용실태 및 시민 만족도 조사",
+   "prize": "모바일 커피 쿠폰(50명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://form.naver.com/response/CYkx3TaltTQ"
+  },
+  {
+   "id": "p23",
+   "title": "2026년 군산시 공식 홍보채널 이용 만족도 조사",
+   "prize": "CJ상품권 1만 원권(100명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://form.naver.com/response/K2yehtXILkv"
+  },
+  {
+   "id": "p24",
+   "title": "행복한 교육 2026 겨울호 빈칸 퀴즈",
+   "prize": "모바일 상품권(추첨)",
+   "due": "2026-12-31",
+   "url": "https://happyedu.moe.go.kr/happy/happyEventPopup.do?nttId=44319"
+  },
+  {
+   "id": "p25",
+   "title": "12월 〈사랑의열매〉 웹진 이모지 퀴즈",
+   "prize": "커피 기프티콘(5명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://nanumnews.or.kr/event/event.html"
+  },
+  {
+   "id": "p26",
+   "title": "ACE 미국AI TOP6 Plus 초성 퀴즈 이벤트",
+   "prize": "투썸플레이스 망고생 케이크(50명)·애플망고주스R+아메리카노R(50명) 추첨",
+   "due": "2026-12-31",
+   "url": "https://www.aceetf.co.kr/cs/notice/7544"
+  },
+  {
+   "id": "p27",
+   "title": "2026년 〈TS 매거진〉 겨울호 ‘오늘도 무사고’ 안전수칙 퀴즈 이벤트",
+   "prize": "TS 여행용 파우치(50명 추첨) [실물·확인필요]",
+   "due": "2026-12-31",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg/viewform"
+  },
+  {
+   "id": "p28",
+   "title": "‘한박웃음’ 2026년 12월호 참여 행사 — 소식지 읽고, 정답 맞히기",
+   "prize": "네이버페이 포인트 5,000원권(20명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://forms.gle/dsXzNS5kdazQ4SbJ7"
+  },
+  {
+   "id": "p29",
+   "title": "‘한박웃음’ 2026년 12월호 참여 행사 — 뒤집어라, 이달의 장면",
+   "prize": "메가MGC커피 모바일 금액권 3,000원(20명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://forms.gle/oh439xrLYqgJxYjX8"
+  },
+  {
+   "id": "p30",
+   "title": "B world 리뉴얼 기념 경품 이벤트",
+   "prize": "맥북 에어 M5(1명)·다이슨 에어랩(2명)·네이버페이 5만원(30명)·배달의민족 3만원(73명)",
+   "due": "2026-12-31",
+   "url": "https://www.bworld.co.kr/benefit/event/bworld-renewal-entry"
+  },
+  {
+   "id": "p31",
+   "title": "NH pay x 박지훈 광고 온에어 이벤트",
+   "prize": "iPhone DUO(1명)·LG 스탠바이미2 MAX(1명)·닌텐도 스위치2(1명)·마샬 윌렌2 스피커(20명)",
+   "due": "2026-12-31",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfD_CT6qC_Bewk5l645Jtpifw--p1A8DgnCJ0_UgxbDkViq6g/viewform"
+  },
+  {
+   "id": "p32",
+   "title": "🐧 어쩌다 펭귄 🐧 로지텍 LIFT 선물받기 이벤트",
+   "prize": "로지텍 버티컬 마우스 LIFT(30명 추첨) [실물·확인필요]",
+   "due": "2026-12-31",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdEwKFGSXiJyXzd8LtNxQbs9AMxVdlVvJldF2MKD3a02LbhGQ/viewform"
+  },
+  {
+   "id": "p33",
+   "title": "칼로리바란스 황금밸런스 이벤트 2차",
+   "prize": "칼로리바란스 치즈 76g·칼바 틴케이스(50명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://promotion.ht.co.kr/?eventPk=28"
+  },
+  {
+   "id": "p34",
+   "title": "2028 G20 정상회의 인천 유치 응원 서명",
+   "prize": "신세계·이마트 상품권 3만 원권(20명)·메가MGC커피 아메리카노(200명)",
+   "due": "2026-12-31",
+   "url": "https://campaign.daum-kg.net/2028g20incheon/m/index.html"
+  },
+  {
+   "id": "p35",
+   "title": "2026년 12월 재정 퀴즈",
+   "prize": "모바일 커피 쿠폰(추첨)",
+   "due": "2026-12-31",
+   "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020"
+  },
+  {
+   "id": "p36",
+   "title": "성인지통계 2026년 12월 정기 퀴즈 이벤트",
+   "prize": "추첨 경품(30명)",
+   "due": "2026-12-31",
+   "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html?q_seq=145&menuId=2005104&rootId=2005000"
+  },
+  {
+   "id": "p37",
+   "title": "전력을 다해 맞혀라! 전력퀴즈 2차 이벤트",
+   "prize": "투썸플레이스 아메리카노 기프티콘(100명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://kepcoquiz.kr/"
+  },
+  {
+   "id": "p38",
+   "title": "2026 해외한류실태조사 이용자 만족도 조사",
+   "prize": "아메리카노 기프티콘(100명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://kstat.surveys.kr/2026/P26120804/index.asp?ResType=4D4302D4F0"
+  },
+  {
+   "id": "p39",
+   "title": "2026 「도솔문예」 만족도 조사",
+   "prize": "스타벅스 상품권(추첨)",
+   "due": "2026-12-31",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSexuBCUnYN9k86AIirGvL9xnhHRAi97ikSKy_GzS3FsxVndbw/viewform"
+  },
+  {
+   "id": "p40",
+   "title": "오후가 되면 떠오르는 버터링&사브레 사연공모 이벤트",
+   "prize": "사브레 252g 1BOX(10명)·버터링 194g 1BOX(10명)",
+   "due": "2026-12-31",
+   "url": "https://form.naver.com/response/3ZsjIwArV5r"
+  },
+  {
+   "id": "p41",
+   "title": "웹진 「건강한 사람들의 건강한 이야기」 4분기 낱말 퀴즈",
+   "prize": "모바일 백화점 상품권 5만 원권·넬보스코 쿠키 3종 세트·GS 모바일 상품권 5천 원권(추첨)",
+   "due": "2026-12-31",
+   "url": "https://www.vegemil.co.kr/webzine/Q4_2026/event/2"
+  },
+  {
+   "id": "p42",
+   "title": "2026년 부산항만공사 홈페이지 만족도 조사",
+   "prize": "모바일 커피 쿠폰(20명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQHo_4l-rV6SpZt-csTup9-B1n0EzGGYa05wWwxgY1FrVbdw/viewform"
+  },
+  {
+   "id": "p43",
+   "title": "뉴스룸 가로세로 낱말 퍼즐 이벤트",
+   "prize": "해피콘 상품권 1만 원 10명·2만 원 5명·해피 폭탄 패키지 3명",
+   "due": "2026-12-31",
+   "url": "https://www.smdnewsroom.co.kr/spc-event-2026-1210/"
+  },
+  {
+   "id": "p44",
+   "title": "통일플러스센터 홈페이지 2026년도 만족도 설문조사",
+   "prize": "스타벅스 아메리카노(Tall) 모바일 상품권(50명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://form.naver.com/response/59eD6Nhi0bG"
+  },
+  {
+   "id": "p45",
+   "title": "〈TS매거진〉 2026년 하반기 만족도 조사",
+   "prize": "커피 교환권(50명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSesO5I65gNsFNRFlwjDeIJex6XRyUXTjP3SfHuaXVx3AmhFxA/viewform"
+  },
+  {
+   "id": "p46",
+   "title": "2026 외교부 공공데이터 대국민 수요조사",
+   "prize": "모바일 기프티콘 1만원 상당(50명)",
+   "due": "2026-12-31",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScQ2TeN1-daJUhCVi9Ss4c9gDHqPTRHJ9nSBr27vkIeovv18g/viewform"
+  },
+  {
+   "id": "p47",
+   "title": "2026년 에어코리아 고객만족도 조사",
+   "prize": "GS25 모바일 금액권 5,000원권(200명)",
+   "due": "2026-12-31",
+   "url": "https://www.airkorea.or.kr/web/eventPopup"
+  },
+  {
+   "id": "p48",
+   "title": "월간 통상 2026년 12월호 낱말 퍼즐·객관식 퀴즈",
+   "prize": "커피 기프티콘(10명)",
+   "due": "2026-12-31",
+   "url": "https://forms.gle/XLTfK7MViU1tvqmx5"
+  },
+  {
+   "id": "p49",
+   "title": "〈국가정상화 프로젝트〉 캠페인 영상 만족도 조사",
+   "prize": "장보기 1만원(5명)·문화 5천원(20명)·편의점 2천원(175명)",
+   "due": "2026-12-31",
+   "url": "https://form.naver.com/response/ELzF1DEjgGU"
+  },
+  {
+   "id": "p50",
+   "title": "2026 「도솔문예」 독자 이벤트",
+   "prize": "디지털온누리 상품권(추첨)",
+   "due": "2026-12-31",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdHuCcLgSTkKvRSJ5lzAMUscSWFkUpDJjixeHmghsBNPS8JWw/viewform"
+  },
+  {
+   "id": "p51",
+   "title": "2026년 영화의전당 고객만족도조사(영화)",
+   "prize": "영화 관람권 1인 2매(10명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMjzmL66Z3vO3APTSeDnKCiEl3rDqbVsMhW_eD1CnYf5o5SQ/viewform"
+  },
+  {
+   "id": "p52",
+   "title": "2026년 영화의전당 고객만족도조사(공연)",
+   "prize": "영화 관람권 1인 2매(10명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgcLGkQFIB6QqM_PeHbMbJ-g0GcEgwdug7zZ8LlI04kPlBEg/viewform"
+  },
+  {
+   "id": "p53",
+   "title": "글로벌 게임산업 트렌드 Vol.79 만족도 조사",
+   "prize": "배달의민족 2만원권(20명)·KOCCA LED 키캡 키링(10명) 추첨 [실물·확인필요]",
+   "due": "2026-12-31",
+   "url": "https://kocca.kr/global/2026_9+10/survey.html"
+  },
+  {
+   "id": "p54",
+   "title": "서울, 모두를 위한 기본교육 퀴즈·정책 체험 이벤트",
+   "prize": "치킨·케이크·피자(45명) + 커피·디저트 세트(450명)",
+   "due": "2026-12-31",
+   "url": "https://campaign.daum-kg.net/edu4all/"
+  },
+  {
+   "id": "p55",
+   "title": "도서관 공간 선호·만족도 조사",
+   "prize": "커피 기프티콘(100명) + 성실 응답 10명 추가 혜택",
+   "due": "2026-12-31",
+   "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=o85MYYNX1k2UsHYT9oR3fn-FMYNMmBtDmLku5-y5A_1UQ0xNVVIyVk1YQkNYVkQzOFhHWUtBSlBOTy4u"
+  },
+  {
+   "id": "p56",
+   "title": "양극화 완화 정책제안 공모",
+   "prize": "문화상품권 2만원 상당(200명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://form.naver.com/response/Gd9NxO7tNxg"
+  },
+  {
+   "id": "p57",
+   "title": "오늘밤 서울은? 온라인 캠페인 — 스탬프 투어·오늘밤 서울 사용법·보드게임",
+   "prize": "치킨 세트 20명·피자 세트 10명, 커피·편의점 상품권·아이스크림 쿠폰 각 150명 추첨(총 480명)",
+   "due": "2026-12-31",
+   "url": "https://campaign.daum-kg.net/seoul24open"
+  },
+  {
+   "id": "p58",
+   "title": "2026년 순천소식지 만족도 설문조사",
+   "prize": "1만원 상당 모바일 기프티콘(50명 추첨)",
+   "due": "2027-01-01",
+   "url": "https://form.naver.com/response/KR6kMKBvSHQ"
+  },
+  {
+   "id": "p59",
+   "title": "천안흥타령관 캐릭터 이름 짓기 이벤트",
+   "prize": "배달상품권 2만 원권(2명)·화제의 토스트 5천 원권(20명)",
+   "due": "2027-01-01",
+   "url": "https://form.naver.com/response/8CLfitHlb5c"
+  },
+  {
+   "id": "p60",
+   "title": "지역정보화 152호 초성퀴즈 — 초성퀴즈 풀고 경품 받자",
+   "prize": "도미노피자 기프트콘(6명 추첨)",
+   "due": "2027-01-03",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSexYEPikhLbbbAys4K_UfFzZ0Aefb_NIMwJ9pQpbVC2iDSvAQ/viewform"
+  },
+  {
+   "id": "p61",
+   "title": "“이번 크리스마스, 일본 어디로 떠날까?” 〈일본 여행 다이어리〉 새 에피소드 기념 이벤트",
+   "prize": "〈일본 여행 다이어리〉 스페셜 기프트(5명)",
+   "due": "2027-01-03",
+   "url": "https://forms.gle/7z6oGNYLKXnraKER7"
+  },
+  {
+   "id": "p62",
+   "title": "올 겨울, 나에게 필요한 부산처방은? 이벤트",
+   "prize": "부산 온기 꾸러미(150명 추첨)",
+   "due": "2027-01-05",
+   "url": "https://form.naver.com/response/1I1QjQVzdER"
+  },
+  {
+   "id": "p63",
+   "title": "웹진 「무돌씨의 마르지 않는 샘」 2026년 만족도 조사",
+   "prize": "배달의민족 5만원권(10명)·올리브영 1만원권(10명)·커피 쿠폰(200명)",
+   "due": "2027-01-05",
+   "url": "https://form.naver.com/response/KPHI7f3KADj"
+  },
+  {
+   "id": "p64",
+   "title": "직장인의 OTT·영화관 트렌드 서베이",
+   "prize": "메가MGC커피 아메리카노(HOT) 기프티콘(100명)",
+   "due": "2027-01-05",
+   "url": "https://smore.im/form/t9C1jqycK8"
+  },
+  {
+   "id": "p65",
+   "title": "e-소식지 《지질자원사람》·공식 SNS 채널 만족도 조사",
+   "prize": "네이버페이 모바일 기프티콘 1만 원권(30명 추첨)",
+   "due": "2027-01-08",
+   "url": "https://form.naver.com/response/FJ79E5yC8NY"
+  },
+  {
+   "id": "p66",
+   "title": "2027년 광명시 시민과의 대화 사전 설문조사",
+   "prize": "커피 쿠폰(50명)",
+   "due": "2027-01-08",
+   "url": "https://form.naver.com/response/j36IRASjSb"
+  },
+  {
+   "id": "p67",
+   "title": "신제품 멀티 스프레이 출시 기념 퀴즈 이벤트",
+   "prize": "스타벅스 상품권 5만 원(3명)·3만 원(5명) + 멀티 스프레이(100명)",
+   "due": "2027-01-08",
+   "url": "https://form.naver.com/response/APdqZKtiNhC"
+  },
+  {
+   "id": "p68",
+   "title": "사보 「녹녹, 자연을 두드리다」 만족도 평가",
+   "prize": "투썸플레이스 아메리카노(20명)",
+   "due": "2027-01-08",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform"
+  },
+  {
+   "id": "p69",
+   "title": "[AI 캠퍼스 이벤트] 프로그래머스와 역량(羊) 키우기",
+   "prize": "배달의민족 5만원권(3명)·투썸 아메리카노(10명)·취업 포트폴리오 가이드(전원)",
+   "due": "2027-01-10",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScaT_mHxue-dUsG5zFV1b34nrAZHP5shSD8Sxtz64C3DDU-IA/viewform"
+  },
+  {
+   "id": "p70",
+   "title": "겨울독서 이벤트 — 숨겨진 비밀 암호를 찾아라!",
+   "prize": "도미노 포테이토피자+콜라(10명)·투썸 스트로베리 초코 생크림(5명)·스타벅스 카페라떼(20명)",
+   "due": "2027-01-10",
+   "url": "https://www.kyowonedu.com/KEP/EVT/2026/WINTERCODE.jsp"
+  },
+  {
+   "id": "p71",
+   "title": "용산구소식 2027년 1월호 다른 그림 찾기 — 동빙고어린이영어도서관",
+   "prize": "기프티콘(정답자 10명 추첨)",
+   "due": "2027-01-12",
+   "url": "https://www.yongsannews.com/vol603/sub16.html"
+  },
+  {
+   "id": "p72",
+   "title": "요즘말 능력고사 1탄, 나는 몇 점?",
+   "prize": "커피 쿠폰(추첨)",
+   "due": "2027-01-15",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdiSTxQnnhkIXU3uq_OpbLplxnTb5DFetv1thHoOKIOplbnXQ/viewform"
+  },
+  {
+   "id": "p73",
+   "title": "웹진 2026 Vol.442 겨울호 — 독립 타임라인을 맞혀라!",
+   "prize": "커피 기프티콘(10명 추첨)",
+   "due": "2027-01-22",
+   "url": "https://form.naver.com/response/JF5JNqldAvq"
+  },
+  {
+   "id": "p74",
+   "title": "「인천의정소식」166호 독자 설문조사",
+   "prize": "커피 기프티콘(6명 추첨)",
+   "due": "2027-01-30",
+   "url": "https://www.icouncil.go.kr/main/vote/voteApplyForm.do?pgno=1&vote_seq=100"
+  },
+  {
+   "id": "p75",
+   "title": "「인천의정소식」166호 독자 이벤트 — 의회 속 숨은 공간 찾기",
+   "prize": "커피 기프티콘(6명 추첨)",
+   "due": "2027-01-30",
+   "url": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80"
+  },
+  {
+   "id": "p76",
+   "title": "〈FOR YOU+〉 겨울호 퀴즈 이벤트",
+   "prize": "커피 기프티콘(10명)",
    "due": "2027-01-31",
    "url": "https://form.naver.com/response/KhUm4JnbYck"
   },
   {
-   "id": "p14",
-   "title": "국립한글박물관 「한박웃음」 12월호 — 소식지 읽고 정답 맞히기",
-   "prize": "네이버페이 5,000원 20명 [사이트 레이아웃 문제로 자동 제출 불가·직접 참여]",
-   "due": "2026-12-31",
-   "url": "https://www.hangeul.go.kr/webzine/202612/sub3_1.html"
+   "id": "p77",
+   "title": "〈FOR YOU+〉 겨울호 독자 후기 이벤트",
+   "prize": "교보문고 기프트카드 2만원권(3명)",
+   "due": "2027-01-31",
+   "url": "https://form.naver.com/response/9UKdjnOpvcP"
   },
   {
-   "id": "p15",
-   "title": "국립한글박물관 「한박웃음」 12월호 — 뒤집어라 이달의 장면",
-   "prize": "메가커피 3,000원 20명 [사이트 레이아웃 문제로 자동 제출 불가·직접 참여]",
-   "due": "2026-12-31",
-   "url": "https://www.hangeul.go.kr/webzine/202612/sub3_2.html"
+   "id": "p78",
+   "title": "유틸픽 오픈 기념 커피 기프티콘 추첨 이벤트",
+   "prize": "커피 기프티콘(추첨)",
+   "due": "2027-01-31",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc2dyD9TGRw6r-q5XXY4wgVqrWFwDh3ayo19sPBkJL2U1yWpg/viewform"
   },
   {
-   "id": "p16",
-   "title": "경희의료원 웹진 〈프러포즈〉 겨울호 퀴즈&독자 후기",
-   "prize": "스타벅스 커피 세트 10명 [12-27 제출 미확인·재시도 필요]",
+   "id": "p79",
+   "title": "유틸픽 개선 의견 보내고 커피 받기",
+   "prize": "커피 기프티콘(추첨)",
+   "due": "2027-01-31",
+   "url": "https://utilpick.com/events/idea"
+  },
+  {
+   "id": "p80",
+   "title": "2026 생물지기 겨울호 이모지 퀴즈",
+   "prize": "컬쳐랜드 전국편의점금액권 2만원권(15명)",
+   "due": "2027-02-26",
+   "url": "https://ehistory.cafe24.com/wp/bio202612/"
+  },
+  {
+   "id": "p81",
+   "title": "웹진 〈프러포즈〉 2026 겨울호 퀴즈&독자 후기",
+   "prize": "스타벅스 커피 세트(10명 추첨)",
    "due": "2027-02-26",
    "url": "https://ehistory.cafe24.com/wp/propose_vol460/"
   }
@@ -693,29 +1281,30 @@
    "url": "https://npaycoin.hkrinfo.pe.kr",
    "status": "ok",
    "items": 57,
-   "message": "2026-12-28 수동 검증 시드 (HISTORY_BY_DATE, 오늘 전체 + 최근 7일 1회성 10원 이상)",
-   "checked_at": "2026-12-28T15:32:06+09:00"
+   "message": "today=2026-12-28 items=57 (recent 7 days once>=10원 포함)",
+   "checked_at": "2026-12-28T15:37:26+09:00"
   },
   "daps_rss": {
    "url": "https://daps.vuedot.co.kr/rss.xml",
    "status": "ok",
-   "items": 16,
-   "message": "2026-12-28 수동 검증 시드 (복수 출처 교차 확인)",
-   "checked_at": "2026-12-28T15:32:06+09:00"
+   "items": 35,
+   "message": "confirmed=35 feeds=16 unconfirmed_skipped=5",
+   "checked_at": "2026-12-28T15:37:26+09:00",
+   "combined_with": "daps"
   },
   "quizday": {
    "url": "https://quiz.jjyu.co.kr/quiz/ok-cashbag/",
    "status": "ok",
    "items": 1,
-   "message": "2026-12-28 수동 검증 시드 (OK캐쉬백 오퀴즈)",
-   "checked_at": "2026-12-28T15:32:06+09:00"
+   "message": "ok_quiz=1 today_links=1; cross_check=match",
+   "checked_at": "2026-12-28T15:37:26+09:00"
   },
   "silsuryung": {
    "url": "https://silsuryung.com/events",
    "status": "ok",
-   "items": 16,
-   "message": "2026-12-28 수동 검증 시드 (진행 중·무로그인 공공 설문/퀴즈)",
-   "checked_at": "2026-12-28T15:32:06+09:00"
+   "items": 81,
+   "message": "ongoing=81 expired_skipped=1 total_parsed=82",
+   "checked_at": "2026-12-28T15:37:26+09:00"
   }
  }
 }
