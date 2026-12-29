@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-28T15:37:26+09:00",
- "date": "2026-12-28",
- "content_hash": "5535a981ab8eb2613b9af4f3ae27793f16e88db151d2b65336b4896c4d0ade5c",
+ "updated_at": "2026-12-29T13:26:32+09:00",
+ "date": "2026-12-29",
+ "content_hash": "7c519cb9b2ccf192c37587f07c52f42da9a3629959aa0be1d398db629b59dd88",
  "rewards": [
   {
    "id": "r101",
    "title": "[00시] SKT T로밍 12원",
    "amt": 12,
    "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
+   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-29",
    "url": "https://ofw.adison.co/u/naverpay/ads/1284617"
   },
   {
@@ -16,7 +16,7 @@
    "title": "[08시] 모두투어 12원",
    "amt": 12,
    "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
+   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-29",
    "url": "https://ofw.adison.co/u/naverpay/ads/1287751"
   },
   {
@@ -24,7 +24,7 @@
    "title": "[10시] 즉시적립 혜택 1원",
    "amt": 1,
    "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
+   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-29",
    "url": "https://ofw.adison.co/u/naverpay/ads/67823"
   },
   {
@@ -32,7 +32,7 @@
    "title": "[14시] 매일 브랜드 뽑기 10원",
    "amt": 10,
    "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
+   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-29",
    "url": "https://campaign2.naver.com/npay/branddraw/?from=pointtab"
   },
   {
@@ -40,7 +40,7 @@
    "title": "[17시] 파파존스 12원",
    "amt": 12,
    "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
+   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-29",
    "url": "https://ofw.adison.co/u/naverpay/ads/1274912"
   },
   {
@@ -48,7 +48,7 @@
    "title": "Npay 홈 3원",
    "amt": 3,
    "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
+   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-29",
    "url": "https://home.pay.naver.com/?from=main_pay_icon"
   },
   {
@@ -56,7 +56,7 @@
    "title": "Npay 홈 3원",
    "amt": 3,
    "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
+   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-29",
    "url": "https://home.pay.naver.com/?from=pay_main"
   },
   {
@@ -64,7 +64,7 @@
    "title": "쇼핑라이브 1원",
    "amt": 1,
    "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
+   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-29",
    "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074"
   },
   {
@@ -72,7 +72,7 @@
    "title": "연금 혜택 확인 20원 (주간)",
    "amt": 20,
    "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
+   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-29",
    "url": "https://ofw.adison.co/u/naverpay/ads/730013"
   },
   {
@@ -80,7 +80,7 @@
    "title": "연금 혜택 확인 20원",
    "amt": 20,
    "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
+   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-29",
    "url": "https://insurance.pay.naver.com/?inflow=point_category"
   },
   {
@@ -88,7 +88,7 @@
    "title": "결제홈 15초 10원 (월5회)",
    "amt": 10,
    "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
+   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-29",
    "url": "https://new-m.pay.naver.com/historybenefit/home"
   },
   {
@@ -96,67 +96,43 @@
    "title": "마이카 최대 12원",
    "amt": 12,
    "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
+   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-29",
    "url": "https://mycar.naver.com/?from=infoPush"
   },
   {
    "id": "r113",
-   "title": "2원 우리",
-   "amt": 2,
+   "title": "Npay 혜택 1원",
+   "amt": 1,
    "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261208_2612_1520"
+   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-29",
+   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261229"
   },
   {
    "id": "r114",
-   "title": "1원 덴프스",
+   "title": "제거죠스 1원",
    "amt": 1,
    "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
-   "url": "https://ofw.adison.co/u/naverpay/ads/1155883"
+   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-29",
+   "url": "https://ofw.adison.co/u/naverpay/ads/1313814"
   },
   {
    "id": "r115",
-   "title": "1원 진주햄",
+   "title": "뉴트리원 1원",
    "amt": 1,
    "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
-   "url": "https://ofw.adison.co/u/naverpay/ads/1002667"
+   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-29",
+   "url": "https://ofw.adison.co/u/naverpay/ads/1044636"
   },
   {
    "id": "r116",
    "title": "한화손보 캐롯 자동차보험 15원",
    "amt": 15,
    "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
+   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28 (지난 7일)",
    "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122801_2612_1615"
   },
   {
    "id": "r117",
-   "title": "Npay 혜택 1원",
-   "amt": 1,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261228"
-  },
-  {
-   "id": "r118",
-   "title": "Npay 우리카드 1원",
-   "amt": 1,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_wooricard_261228"
-  },
-  {
-   "id": "r119",
-   "title": "Npay 해외QR결제 중국 1원",
-   "amt": 1,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-28",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_china_261228"
-  },
-  {
-   "id": "r120",
    "title": "KB손해보험 15원",
    "amt": 15,
    "unit": "원",
@@ -164,7 +140,7 @@
    "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122601_2612_0959"
   },
   {
-   "id": "r121",
+   "id": "r118",
    "title": "아우디 10원",
    "amt": 10,
    "unit": "원",
@@ -172,7 +148,7 @@
    "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261226_1756"
   },
   {
-   "id": "r122",
+   "id": "r119",
    "title": "삼성화재 15원",
    "amt": 15,
    "unit": "원",
@@ -180,771 +156,415 @@
    "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122501_2612_1439"
   },
   {
-   "id": "r123",
+   "id": "r120",
    "title": "아이허브 15원",
    "amt": 15,
    "unit": "원",
    "source": "npaycoin.hkrinfo.pe.kr · 2026-12-24 (지난 7일)",
    "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122301_2612_1030"
-  },
-  {
-   "id": "r124",
-   "title": "[14시] 단꿈e 유튜브 구독 180원",
-   "amt": 180,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://ofw.adison.co/u/naverpay/ads/1287046"
-  },
-  {
-   "id": "r125",
-   "title": "롯데마트 제타 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122102_2612_1137"
-  },
-  {
-   "id": "r126",
-   "title": "컬리N마트 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120108_2612_1026"
-  },
-  {
-   "id": "r127",
-   "title": "NOL 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121801_2612_1607"
-  },
-  {
-   "id": "r128",
-   "title": "네이버 버드 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121602_2612_1131"
-  },
-  {
-   "id": "r129",
-   "title": "지마켓 꼭 멤버십 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121603_2612_1535"
-  },
-  {
-   "id": "r130",
-   "title": "HIGHEND 홀리데이 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121001_2612_1543"
-  },
-  {
-   "id": "r131",
-   "title": "뉴트리원 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121002_2612_1034"
-  },
-  {
-   "id": "r132",
-   "title": "덴프스 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121003_2612_1034"
-  },
-  {
-   "id": "r133",
-   "title": "센트룸 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121004_2612_1726"
-  },
-  {
-   "id": "r134",
-   "title": "드시모네 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121005_2612_1037"
-  },
-  {
-   "id": "r135",
-   "title": "지누스 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121006_2612_1038"
-  },
-  {
-   "id": "r136",
-   "title": "CJ제일제당 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121007_2612_1435"
-  },
-  {
-   "id": "r137",
-   "title": "리드볼트 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121008_2612_1721"
-  },
-  {
-   "id": "r138",
-   "title": "정관장 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121009_2612_1715"
-  },
-  {
-   "id": "r139",
-   "title": "메디큐브 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121010_2612_1124"
-  },
-  {
-   "id": "r140",
-   "title": "종근당건강 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121011_2612_1751"
-  },
-  {
-   "id": "r141",
-   "title": "네스프레소 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121012_2612_1844"
-  },
-  {
-   "id": "r142",
-   "title": "입생로랑 뷰티 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121013_2612_1231"
-  },
-  {
-   "id": "r143",
-   "title": "폴라로이스 스토어 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121014_2612_1041"
-  },
-  {
-   "id": "r144",
-   "title": "Npay 우리체크카드 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120706_2612_1500"
-  },
-  {
-   "id": "r145",
-   "title": "네이버 캘린더 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120107_2612_1437"
-  },
-  {
-   "id": "r146",
-   "title": "고향사랑기부제 위기브 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120101_2612_1216"
-  },
-  {
-   "id": "r147",
-   "title": "Npay biz 신한통장 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120106_2612_1443"
-  },
-  {
-   "id": "r148",
-   "title": "선플을 응원해 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120110_2612_1409"
-  },
-  {
-   "id": "r149",
-   "title": "네이버예약 15원",
-   "amt": 15,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026112401_2611_1250"
-  },
-  {
-   "id": "r150",
-   "title": "네이버페이 혜택 동의 20원",
-   "amt": 20,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=130133_261101_tjsxor_1200"
-  },
-  {
-   "id": "r151",
-   "title": "DB손해보험 10원",
-   "amt": 10,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261221_2612_2_1522"
-  },
-  {
-   "id": "r152",
-   "title": "메리츠증권 10원",
-   "amt": 10,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121101_2612_1513"
-  },
-  {
-   "id": "r153",
-   "title": "벤츠 10원",
-   "amt": 10,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261211_1809"
-  },
-  {
-   "id": "r154",
-   "title": "렉서스 10원",
-   "amt": 10,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_car_261208_1816"
-  },
-  {
-   "id": "r155",
-   "title": "[06시] HD현대 인스타 120원",
-   "amt": 120,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://ofw.adison.co/u/naverpay/ads/1285399"
-  },
-  {
-   "id": "r156",
-   "title": "[06시] HD현대 유튜브 120원",
-   "amt": 120,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://ofw.adison.co/u/naverpay/ads/1285627"
-  },
-  {
-   "id": "r157",
-   "title": "[08시] 제주항공 12원",
-   "amt": 12,
-   "unit": "원",
-   "source": "npaycoin.hkrinfo.pe.kr · 2026-12-22 (지난 7일)",
-   "url": "https://ofw.adison.co/u/naverpay/ads/889076"
   }
  ],
  "quiz": [
   {
    "id": "q1",
-   "app": "캐시워크 돈버는퀴즈",
-   "quiz": "일양약품 바나바리프 선착순 한정 특가 — 캐시딜에서 일양약품 바나바리프를 단 하루! 단 OOOO개만 선착순 한정으로 특가를 진행합니다. 바나바는 식후 혈당 상승 억제에 도움을 줄 수 있는 코로솔산을 함유한 건강기능식품입니다. 빈칸에 들어갈 알맞은 숫자는 무엇일까요?",
-   "answer": "1000",
+   "app": "카카오페이 퀴즈타임",
+   "quiz": "카카오페이 퀴즈타임 오전 10시 — 29CM에서 3일간 열리는 올해 마지막 OOOO는?",
+   "answer": "이구데이",
    "factor": 1.0
   },
   {
    "id": "q2",
-   "app": "캐시워크 돈버는퀴즈",
-   "quiz": "원씽 유기농 호호바오일50ml 가 캐시딜 단독 할인으로 15,500원+(100명 한정-미니병풀미스트 증정)+무료배송 으로 진행됩니다. 원씽 유기농 호호바 오일은 100% 천연 호호바 오일로, 보습/OO을 주어 피부를 매끈하게 만들어줍니다. 그리고 사람의 피지와 흡사한 분자 구조로 유수분 밸런스 조절에 탁월합니다. 여기서 OO은 무엇일까요?(힌트 : ㅇㅇ",
-   "answer": "영양",
+   "app": "카카오뱅크 AI 퀴즈",
+   "quiz": "카카오뱅크 AI 이모지 퀴즈 낮 12시 — 카카오뱅크 AI 이모지 퀴즈 (2회차)",
+   "answer": "에누리",
    "factor": 1.0
   },
   {
    "id": "q3",
-   "app": "캐시워크 돈버는퀴즈",
-   "quiz": "멜라듀스 기미크림 — 노화의 상징인 기미잡티, 새해에 삭제해보실 분~! 이번주만 멜라듀스 고기능성 미백크림을 개당 24,000원 인터넷 최저가에 구매하실 수 있습니다🤩 그렇다면 왜 멜라듀스 크림이 필요할까요? 앰플은 채우고, 크림은 지킵니다. 멜라듀스 크림으로 피부 ㅇㅇ 케어까지 함께💛 미백 관리를 끝까지 케어해보세요. 빈칸에 들어갈 단어는 무엇일까요?",
-   "answer": "장벽",
+   "app": "카카오뱅크 AI 퀴즈",
+   "quiz": "카카오뱅크 AI 이모지 퀴즈 오전 8시 문제",
+   "answer": "반죽",
    "factor": 1.0
   },
   {
    "id": "q4",
-   "app": "캐시워크 돈버는퀴즈",
-   "quiz": "추워서 더 챙기기 싫은 야채, 억지로 먹는것도 억울한데 심지어 비싸다구요? 샐러드 한그릇 값으로 한달 내내 맛있게 챙겨드릴게요!🧡소휘 샐러드 구미🧡 다가오는 새해엔 1알 400원으로 가볍게 관리 시작하세요! 진짜 야채 6.9배 찐하게 농축해 OO원료로 90% 꽉-채운 상큼쫀득 구미 1알! 여기서 OO은? (힌트 : ㅎㅅ)",
-   "answer": "핵심",
+   "app": "카카오뱅크 AI 퀴즈",
+   "quiz": "카카오뱅크 OX 퀴즈 — 카카오뱅크 후불교통카드 기능을 Apple Pay에 추가해서 쓸 수 있다.",
+   "answer": "X",
    "factor": 1.0
   },
   {
    "id": "q5",
-   "app": "캐시워크 돈버는퀴즈",
-   "quiz": "추워서 더 챙기기 싫은 야채, 억지로 먹는것도 억울한데 심지어 비싸다구요? 샐러드 한그릇 값으로 한달 내내 맛있게 챙겨드릴게요!🧡소휘 샐러드 구미🧡 다가오는 새해엔 1알 400원으로 가볍게 관리 시작하세요! 진짜 야채 6.9배 찐하게 농축해 핵심OO로 90% 꽉-채운 상큼쫀득 구미 1알! 여기서 OO은? (힌트 : ㅇㄹ)",
-   "answer": "원료",
+   "app": "나만의닥터 건강퀴즈",
+   "quiz": "나만의닥터 건강퀴즈 — 미녹시딜을 바르고 초기에 머리카락이 더 빠지면, 약이 안 맞는다는 뜻이다",
+   "answer": "X",
    "factor": 1.0
   },
   {
    "id": "q6",
-   "app": "캐시워크 돈버는퀴즈",
-   "quiz": "추워서 더 챙기기 싫은 야채, 억지로 먹는것도 억울한데 심지어 비싸다구요? 샐러드 한그릇 값으로 한달 내내 맛있게 챙겨드릴게요!🧡소휘 샐러드 구미🧡 다가오는 새해엔 1알 400원으로 가볍게 관리 시작하세요! 진짜 OO 6.9배 찐하게 농축해 핵심원료로 90% 꽉-채운 상큼쫀득 구미 1알! 여기서 OO은? (힌트 : ㅇㅊ)",
-   "answer": "야채",
+   "app": "모니모 모니스쿨·오늘의 영어",
+   "quiz": "모니모 영어챌린지 — 나 지금 뭐 하고 있는 중이야.",
+   "answer": "① in / middle ② tied / up ③ totally / free",
    "factor": 1.0
   },
   {
    "id": "q7",
-   "app": "캐시워크 돈버는퀴즈",
-   "quiz": "추워서 더 챙기기 싫은 야채, 억지로 먹는것도 억울한데 심지어 비싸다구요? 샐러드 한그릇 값으로 한달 내내 맛있게 챙겨드릴게요!🧡소휘 샐러드 구미🧡 다가오는 새해엔 1알 400원으로 가볍게 관리 시작하세요! 진짜 야채 6.9배 찐하게 농축해 핵심원료로 OO% 꽉-채운 상큼쫀득 구미 1알! 여기서 OO은? (힌트 : 숫자)",
-   "answer": "90",
+   "app": "NH올원뱅크 디깅퀴즈",
+   "quiz": "NH올원뱅크 디깅퀴즈 — 신라는 삼국 가운데 가장 먼저 불교를 국가적으로 공인한 나라이다.",
+   "answer": "X",
    "factor": 1.0
   },
   {
    "id": "q8",
-   "app": "카카오페이 퀴즈타임",
-   "quiz": "카카오페이 퀴즈타임 오전 10시 — 연말정산 준비는 OOOO 기부로!",
-   "answer": "고향사랑",
+   "app": "캐시워크 돈버는퀴즈",
+   "quiz": "일양약품 바나바리프 선착순 한정 특가 — 캐시딜에서 일양약품 바나바리프를 단 하루! 단 OOOO개만 선착순 한정으로 특가를 진행합니다.",
+   "answer": "1000",
    "factor": 1.0
   },
   {
    "id": "q9",
-   "app": "캐시닥·타임스프레드·지니어트 용돈퀴즈",
-   "quiz": "리비힐 전상품 𝟏𝟎% 추가할인 쿠폰받을거양! — 전국 40개 이상 전문기관 입점 브랜드 리비힐의 엑소좀 앰플은 자사몰 판매 랭킹 ㅇ위를 자랑하는 제품입니다. ㅇ은 무엇일까요? (힌트 : 숫자)",
-   "answer": "1",
-   "factor": 0.7
+   "app": "캐시워크 돈버는퀴즈",
+   "quiz": "소휘 샐러드 구미 — 핵심OO로 90% 꽉-채운 상큼쫀득 구미 1알! 여기서 OO은? (힌트 : ㅇㄹ)",
+   "answer": "원료",
+   "factor": 1.0
   },
   {
    "id": "q10",
-   "app": "캐시닥·타임스프레드·지니어트 용돈퀴즈",
-   "quiz": "리비힐 전상품 𝟏𝟎% 추가할인 쿠폰받을거양! — 리비힐 엑소좀 앰플은 슬슬 피부 노화 걱정이 되어 ㅇㅇㅇ 제품을 찾고 있는 분, 피부 개선 및 안티에이징에 관심이 많은 분들에게 추천합니다. ㅇㅇㅇ은 무엇일까요? (초성 : ㄱㅇㅇ)",
-   "answer": "고영양",
-   "factor": 0.7
+   "app": "KB Pay 퀴즈",
+   "quiz": "KB스타뱅킹 스타퀴즈 — 국민연금 가입 기간이 10년 이상이면 지급개시연령 이후부터 평생 매월 받을 수 있는 연금은 무엇일까요?",
+   "answer": "노령연금",
+   "factor": 1.0
   },
   {
    "id": "q11",
-   "app": "캐시닥·타임스프레드·지니어트 용돈퀴즈",
-   "quiz": "리비힐 전상품 𝟏𝟎% 추가할인 쿠폰받을거양! — 리비힐 엑소좀 앰플은 엑소좀 핵심 성분을 앰플 한 병에 그대로 담아 럭셔리 ㅇㅇㅇ가 가능한 제품입니다. ㅇㅇㅇ는 무엇일까요? (초성 : ㅎㅋㅇ)",
-   "answer": "홈케어",
-   "factor": 0.7
+   "app": "KB Pay 퀴즈",
+   "quiz": "KB Pay 오늘의 퀴즈 — KB Pay 쇼핑 매일10시 '굿바이 2026' 농협안심한우 1등급 모음전에서 업진살 400G 가격은?",
+   "answer": "29,610원",
+   "factor": 1.0
   },
   {
    "id": "q12",
-   "app": "캐시닥·타임스프레드·지니어트 용돈퀴즈",
-   "quiz": "[가성비식단] 샐러드 한그릇 값으로한달 내내 먹어요 — 추워서 더 챙기기 싫은 야채, 억지로 먹는것도 억울한데 심지어 비싸다구요? 샐러드 한그릇 값으로 한달 내내 맛있게 챙겨드릴게요!🧡소휘 샐러드 구미🧡 다가오는 새해엔 1알 400원으로 가볍게 관리 시작하세요! 진짜 야채 6.9배 찐하게 농축해 OO원료로 90% 꽉-채운 상큼쫀득 구미 1알! 여기서 OO…",
-   "answer": "핵심",
-   "factor": 0.7
+   "app": "KB Pay 퀴즈",
+   "quiz": "KB스타뱅킹 한국사 매일 퀴즈 — (가)에 들어갈 인물로 옳은 것은? 호: 춘사(春史), 생몰년: 1902년~1937년, 주요 활동: 회령에서 3·1 운동 참여, 청회선 터널 폭파 미수 사건에 연루되어 수감, 1926년 단성사에서 개봉한 영화 '아리랑'의 감독·주연을 맡음",
+   "answer": "나운규",
+   "factor": 1.0
   },
   {
    "id": "q13",
-   "app": "캐시닥·타임스프레드·지니어트 용돈퀴즈",
-   "quiz": "[가성비식단] 샐러드 한그릇 값으로한달 내내 먹어요 — 추워서 더 챙기기 싫은 야채, 억지로 먹는것도 억울한데 심지어 비싸다구요? 샐러드 한그릇 값으로 한달 내내 맛있게 챙겨드릴게요!🧡소휘 샐러드 구미🧡 다가오는 새해엔 1알 400원으로 가볍게 관리 시작하세요! 진짜 야채 6.9배 찐하게 농축해 핵심OO로 90% 꽉-채운 상큼쫀득 구미 1알! 여기서 OO…",
-   "answer": "원료",
-   "factor": 0.7
+   "app": "케이뱅크 AI퀴즈",
+   "quiz": "케이뱅크 AI 오늘의 퀴즈 — 주식이나 부동산 등 보유 자산의 가치가 상승하면서 소비가 증가하는 경제 현상은?",
+   "answer": "부의 효과",
+   "factor": 1.0
   },
   {
    "id": "q14",
-   "app": "캐시닥·타임스프레드·지니어트 용돈퀴즈",
-   "quiz": "[가성비식단] 샐러드 한그릇 값으로한달 내내 먹어요 — 추워서 더 챙기기 싫은 야채, 억지로 먹는것도 억울한데 심지어 비싸다구요? 샐러드 한그릇 값으로 한달 내내 맛있게 챙겨드릴게요!🧡소휘 샐러드 구미🧡 다가오는 새해엔 1알 400원으로 가볍게 관리 시작하세요! 진짜 OO 6.9배 찐하게 농축해 핵심원료로 90% 꽉-채운 상큼쫀득 구미 1알! 여기서 OO…",
-   "answer": "야채",
-   "factor": 0.7
+   "app": "신한 쏠퀴즈·쏠야구 퀴즈",
+   "quiz": "신한 슈퍼SOL 출석퀴즈 — \"어닝콜 라이브\" 서비스는 기업 실적발표를 크게 아래 3가지를 정보를 제공한다. 1.한국어 실시간 제공/ 2. 시그널 분석&이슈요약/ 3. 실적 공시",
+   "answer": "O",
+   "factor": 1.0
   },
   {
    "id": "q15",
    "app": "신한 쏠퀴즈·쏠야구 퀴즈",
-   "quiz": "신한 슈퍼SOL 출석퀴즈 — 네이버스토어 똑똑하게 쇼핑하세요! 신한SOL페이 쇼핑혜택을 통해 네이버스토어에서 결제하면 제공되는 추가 혜택은?",
-   "answer": "결제금액의 1% 포인트 적립",
+   "quiz": "신한카드 퀴즈팡팡 — 국가별 해외이용 혜택과 편의서비스 등을 안내하는 신한카드 해외 메뉴의 이름은 무엇일까요?",
+   "answer": "해외 혜택",
    "factor": 1.0
   },
   {
    "id": "q16",
    "app": "신한 쏠퀴즈·쏠야구 퀴즈",
-   "quiz": "신한은행 쏠퀴즈 — 일본 프로야구 센트럴리그 소속 구단이 아닌 곳은 어디일까요?",
-   "answer": "닛폰햄 파이터스",
+   "quiz": "신한은행 쏠퀴즈 — 붉은 실밥이 둘러진 흰색 야구공 모양 얼굴로 유명한 미스터 메트를 마스코트로 둔 MLB 구단은?",
+   "answer": "뉴욕 메츠",
    "factor": 1.0
   },
   {
    "id": "q17",
-   "app": "신한 쏠퀴즈·쏠야구 퀴즈",
-   "quiz": "신한카드 퀴즈팡팡 — 신한 SOL페이 고향사랑기부에서 전남 광주 남구에 10만원을 기부하면 받을 수 있는 마이신한포인트는 얼마일까요?",
-   "answer": "2만P",
+   "app": "에이헬스(머니워크) 건강퀴즈",
+   "quiz": "돈버는 건강 퀴즈 — 운동 후 충분한 휴식은 근육 성장을 돕는다.",
+   "answer": "O",
    "factor": 1.0
   },
   {
    "id": "q18",
-   "app": "카카오뱅크 AI 퀴즈",
-   "quiz": "카카오뱅크 AI 이모지 퀴즈 낮 12시 문제",
-   "answer": "명세서",
-   "factor": 1.0
-  },
-  {
-   "id": "q19",
-   "app": "카카오뱅크 AI 퀴즈",
-   "quiz": "카카오뱅크 OX 퀴즈 — Apple Pay로 결제한 건은 실물 카드를 가져가도 취소할 수 있다.",
+   "app": "하나원큐 축구Play·금융생활 OX",
+   "quiz": "하나원큐 슬기로운 금융생활 OX — 하나원큐에서 개인형퇴직연금(IRP)을 가입하더라도 직장인은 연말정산시 세액공제 혜택을 전혀 받을 수 없다.",
    "answer": "X",
    "factor": 1.0
   },
   {
+   "id": "q19",
+   "app": "하나원큐 축구Play·금융생활 OX",
+   "quiz": "하나원큐 축구Play 퀴즈 — 축구 경기에서 선수가 머리를 이용해 공을 패스하거나 슈팅하는 기술을 무엇이라고 할까요?",
+   "answer": "헤딩",
+   "factor": 1.0
+  },
+  {
    "id": "q20",
-   "app": "카카오뱅크 AI 퀴즈",
-   "quiz": "카카오뱅크 AI 이모지 퀴즈 오전 8시 문제",
-   "answer": "플랫폼",
+   "app": "닥터나우 오늘의 퀴즈",
+   "quiz": "닥터나우 오늘의 퀴즈 — 타이레놀은 빈속에 먹어도 되는 약이다",
+   "answer": "O",
    "factor": 1.0
   },
   {
    "id": "q21",
-   "app": "모니모 모니스쿨·오늘의 영어",
-   "quiz": "모니모 영어챌린지 — 전 당신에게 푹 빠졌어요.",
-   "answer": "① really / into ② thing / you ③ not / that",
+   "app": "비트버니 오늘의 퀴즈",
+   "quiz": "비트버니 오늘의 상식 퀴즈 — OOOO란, 중대한 질병이나 장해 등 약관에서 정한 사유가 생기면 이후 보험료를 내지 않아도 보장이 그대로 유지되는 제도예요.",
+   "answer": "납입면제",
    "factor": 1.0
   },
   {
    "id": "q22",
-   "app": "나만의닥터 건강퀴즈",
-   "quiz": "나만의닥터 건강퀴즈 — 심하게 기침만 해도 갈비뼈에 금이 갈 수 있다",
-   "answer": "O",
+   "app": "비트버니 오늘의 퀴즈",
+   "quiz": "비트버니 오늘의 OX 퀴즈 — 정기예금 만기일이 지나도 찾지 않으면 처음 약정한 금리가 그대로 계속 적용돼요.",
+   "answer": "X",
    "factor": 1.0
   },
   {
    "id": "q23",
-   "app": "OK캐쉬백 오퀴즈",
-   "quiz": "나비엔매직 최대혜택가 나비엔매직BEST제품 — 12월 연ㅁ 특가 나비엔 매직 라이브 라이브 중 구매 시 1구 인덕션 증정 이벤트! 요리시간 절반으로 똑똑한 나비엔 매직 주방템! 스타 셰프 에드워드리가 제안하는 쾌적하고 스마트한 주방 나비엔 매직 BEST 제품! 나비엔 매직 전기레인지 인덕션, 멀티 광파오븐, 전자레인지 까지! 최대 혜택을 나비엔 매직 라이…",
-   "answer": "말",
-   "factor": 1.0
-  },
-  {
-   "id": "q24",
-   "app": "KB Pay 퀴즈",
-   "quiz": "KB Pay 오늘의 퀴즈 — 2027년 나의 운세가 궁금하다면? 'KB스타뱅킹'에서 재미로 즐길 수 있는 운세서비스의 이름은 무엇일까요?",
-   "answer": "운세상점",
-   "factor": 1.0
-  },
-  {
-   "id": "q25",
-   "app": "KB Pay 퀴즈",
-   "quiz": "KB스타뱅킹 한국사 매일 퀴즈 — 다음 설명에 대한 O/X 정답으로 올바른 것은? 청산리 전투는 김좌진의 북로 군정서와 홍범도의 대한 독립군 등 독립군 연합 부대가 백운평, 어랑촌 등에서 일본군을 크게 물리친 전투이다.",
-   "answer": "O",
-   "factor": 1.0
-  },
-  {
-   "id": "q26",
-   "app": "KB Pay 퀴즈",
-   "quiz": "KB스타뱅킹 스타퀴즈 — 사람처럼 움직이는 로봇을 무엇이라고 할까요?",
-   "answer": "휴머노이드",
-   "factor": 1.0
-  },
-  {
-   "id": "q27",
-   "app": "하나원큐 축구Play·금융생활 OX",
-   "quiz": "하나원큐 슬기로운 금융생활 OX — 하나원큐 놀이터에는 최대 1만 리디포인트를 받을 수 있는 이벤트가 있다.",
-   "answer": "O",
-   "factor": 1.0
-  },
-  {
-   "id": "q28",
-   "app": "하나원큐 축구Play·금융생활 OX",
-   "quiz": "하나원큐 축구Play 퀴즈 — 축구 경기에서 한 팀이 5골을 득점하고 2골을 실점했다면 득실차는 얼마일까요?",
-   "answer": "+3",
-   "factor": 1.0
-  },
-  {
-   "id": "q29",
-   "app": "케이뱅크 AI퀴즈",
-   "quiz": "케이뱅크 AI 오늘의 퀴즈 — 고객이 구매하려는 상품과 관련된 다른 상품을 함께 구매하도록 유도하는 판매 전략은?",
-   "answer": "크로스셀링",
-   "factor": 1.0
-  },
-  {
-   "id": "q30",
-   "app": "에이헬스(머니워크) 건강퀴즈",
-   "quiz": "돈버는 건강 퀴즈 — 충분한 잠은 체중 관리에도 영향을 줄 수 있다.",
-   "answer": "O",
-   "factor": 1.0
-  },
-  {
-   "id": "q31",
-   "app": "NH올원뱅크 디깅퀴즈",
-   "quiz": "NH올원뱅크 디깅퀴즈 — 같은 금액의 퇴직연금이라도 어떻게 운용하느냐에 따라 나중에 받는 금액이 달라질 수 있다.",
-   "answer": "O",
-   "factor": 1.0
-  },
-  {
-   "id": "q32",
-   "app": "닥터나우 오늘의 퀴즈",
-   "quiz": "닥터나우 오늘의 퀴즈 — 칸디다 질염은 곰팡이균이 원인이다",
-   "answer": "O",
-   "factor": 1.0
-  },
-  {
-   "id": "q33",
    "app": "H.Point 오늘의 퀴즈",
-   "quiz": "H.Point 오늘의 퀴즈 — 화가 조르조 모란디의 작품을 더현대 서울 ALT.1에서 만나볼 수 있습니다.이번 전시에서는 모란디가 바라본 사물을 작품과 나란히 바라보고 국내 최초 공개되는 자화상까지 감상할 수 있는데요.더현대Hi에서 H.Point 통합회원이라면 특별 할인가로 입장할 수 있습니다. 입장 가격은 얼마일까요?",
-   "answer": "18,000원",
-   "factor": 1.0
-  },
-  {
-   "id": "q34",
-   "app": "비트버니 오늘의 퀴즈",
-   "quiz": "비트버니 오늘의 상식 퀴즈 — 000란, 값이 오르면 실질소득이 줄어드는 효과 탓에 오히려 수요량이 늘어나는 특수한 열등재예요.",
-   "answer": "기펜재",
-   "factor": 1.0
-  },
-  {
-   "id": "q35",
-   "app": "비트버니 오늘의 퀴즈",
-   "quiz": "비트버니 오늘의 OX 퀴즈 — 자동차세를 한 해 치를 미리 한꺼번에 내면 세금을 깎아줘요.",
-   "answer": "O",
+   "quiz": "H.Point 오늘의 퀴즈 — 더현대Hi 현대식품관에서는 바이어가 신뢰하는 ‘위대한 생산자’를 소개합니다.최고의 맛과 탐스러운 크기, 토종 품종부터 신품종까지! 식탁을 빛내는 생산자들의 생생한 산지소식과 정성으로 키워낸 맛있는 결실을 만나보세요.12월 위대한 생산자 중 최이영 생산자의 상품은 무엇일까요?",
+   "answer": "골드베리딸기",
    "factor": 1.0
   }
  ],
  "public": [
   {
    "id": "p1",
-   "title": "연안상식 퀴즈 이벤트",
-   "prize": "모바일 기프티콘 5,000원권(100명)",
-   "due": "2026-12-28",
-   "url": "https://coast.mof.go.kr/coastScene/event/quiz.do"
-  },
-  {
-   "id": "p2",
-   "title": "2026 경기문화재단 고객소통채널 이용자 만족도 조사",
-   "prize": "GS25 모바일 상품권 2,000원권(300명 추첨)",
-   "due": "2026-12-28",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeZEkNvsSC-AUp7UPAo_0B0KoZo0xmlur5A40WGzwvPJ0XlSg/viewform"
-  },
-  {
-   "id": "p3",
-   "title": "2026 생활체육포털 홈페이지 만족도조사",
-   "prize": "모바일 커피 쿠폰(50명 추첨)",
-   "due": "2026-12-28",
-   "url": "https://forms.gle/XSigYBiSt4qH7t6a8"
-  },
-  {
-   "id": "p4",
-   "title": "삼천리그룹 온라인 사보 ‘Together’ 2026년 12월호 퀴즈·설문 이벤트",
-   "prize": "메가MGC 커피 기프티콘(20명 추첨)",
-   "due": "2026-12-28",
-   "url": "http://sabo.samchully.co.kr/202612/event.php"
-  },
-  {
-   "id": "p5",
    "title": "국가해양환경 온라인 교육센터 이용만족도·교육과정 설문조사",
    "prize": "커피 쿠폰 90명·케이크 쿠폰 10명",
    "due": "2026-12-29",
    "url": "https://form.naver.com/response/AfJ4VwFUBhq"
   },
   {
-   "id": "p6",
+   "id": "p2",
    "title": "🎅 1분이면 끝!, 씨울프에게 바란다!",
    "prize": "편의점 3,000원권(30명)·팽창식 구명조끼(2명) 추첨 [실물·확인필요]",
    "due": "2026-12-29",
    "url": "https://form.naver.com/response/4uyajkjGD3r"
   },
   {
-   "id": "p7",
+   "id": "p3",
    "title": "2026년 알기 쉬운 입법예고 만족도 조사",
    "prize": "커피 기프티콘(10명)",
    "due": "2026-12-29",
    "url": "https://forms.gle/pa7EFZL894hpsiGj8"
   },
   {
-   "id": "p8",
+   "id": "p4",
    "title": "겨울철 안전수칙 낱말 퀴즈 이벤트",
    "prize": "메가커피 상품권(추첨·인원 미표기)",
    "due": "2026-12-29",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtogpS8OlCVRXD0tSkSKhraArBs2tgusnXUhfwzDNZXR9e_Q/viewform"
   },
   {
-   "id": "p9",
-   "title": "웹진 2026년 12월호 「마음을 잇다」 발행 기념 퀴즈 이벤트",
-   "prize": "네이버포인트 1만원 교환권(50명)·편의점 모바일 5천원 상품권(100명) 추첨",
-   "due": "2026-12-30",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform"
+   "id": "p5",
+   "title": "2026년 에어코리아 고객만족도 조사",
+   "prize": "GS25 모바일 금액권 5,000원권(200명)",
+   "due": "2026-12-29",
+   "url": "https://www.airkorea.or.kr/web/eventPopup"
   },
   {
-   "id": "p10",
+   "id": "p6",
+   "title": "2026, 연말 우체통 이벤트",
+   "prize": "파르나스 웨이루 셰프 시그니처(2인) 식사권(2명)·아웃백 기프트카드 5만원권(20명)·투썸플레이스 스초생(30명) 추첨",
+   "due": "2026-12-30",
+   "url": "https://beyondapartment.kr/events/xi-298-2"
+  },
+  {
+   "id": "p7",
    "title": "2026 정부24 개선의견 이벤트",
    "prize": "네이버페이 1만 원권(400명)",
    "due": "2026-12-30",
    "url": "https://intraplus.gov.kr/mngpor/otsd/surveyMng/srvyUrl.do?param=6d454e1b8902a98ce3a262f056e443932682f8aef8e9b22071cfa111b3d3db38:6c60e1d6e425c35b8af67a9d8dbe4949:lHdVIpeyQ1mgAUY+ndvITspRZJaiHMplLsImCR3IfHAMOfs4LUqozbvhd/9CLPalD1WoqpjxokIDjcjli6WuNA=="
   },
   {
-   "id": "p11",
+   "id": "p8",
    "title": "2026년 SNS 이용 만족도 및 정책사업 체감도 조사",
    "prize": "네이버페이 포인트 1만 원권(250명 추첨)",
    "due": "2026-12-30",
    "url": "https://form.naver.com/response/9y1ZKj5HJeS"
   },
   {
-   "id": "p12",
+   "id": "p9",
    "title": "월간 「서울의회」 2026년 12월호 웹진 가로세로 낱말 퀴즈",
    "prize": "투썸플레이스 떠먹는 아박+아메리카노(10명)",
    "due": "2026-12-30",
    "url": "https://webzine.smc.seoul.kr/2026/12/event.html"
   },
   {
-   "id": "p13",
+   "id": "p10",
    "title": "모두의 AI 칭찬왕 활용 사례 공모",
    "prize": "상품권 3만원(150건 선정)",
    "due": "2026-12-31",
    "url": "https://form.naver.com/response/6Fgizf0uFa7"
   },
   {
-   "id": "p14",
+   "id": "p11",
    "title": "2026년 12월 이달의 나라사랑 퀴즈",
    "prize": "모바일 문화상품권 5,000원(10명 추첨)",
    "due": "2026-12-31",
    "url": "https://gjkimkoo.or.kr/theme/actstyle/html/sub5/01.php"
   },
   {
-   "id": "p15",
+   "id": "p12",
    "title": "2026 코레일 베스트 서비스 국민투표",
    "prize": "아메리카노 1잔(추첨 500명)",
    "due": "2026-12-31",
    "url": "https://form.naver.com/response/1sMoU0ZbSt3"
   },
   {
-   "id": "p16",
+   "id": "p13",
    "title": "레인보우전망대 새 명칭 공모",
    "prize": "남해사랑상품권 ‘화전’ 50만 원(최종 선정 1명)·5만 원(최종심사대상 9명)",
    "due": "2026-12-31",
    "url": "https://form.naver.com/response/GvI8lpEMbDA"
   },
   {
-   "id": "p17",
+   "id": "p14",
    "title": "새 홈페이지 오픈 기념 축하 댓글 이벤트",
    "prize": "투썸플레이스 아메리카노 모바일 쿠폰(100명 추첨)",
    "due": "2026-12-31",
    "url": "https://www.aviation.or.kr/kor/51/event"
   },
   {
-   "id": "p18",
+   "id": "p15",
    "title": "2026년 문화상품 공모전 선정작(5점) 선호도 조사",
    "prize": "펜슬 파우치(50명 추첨) [실물·확인필요]",
    "due": "2026-12-31",
    "url": "https://form.naver.com/response/HGXHQpO0R8Z"
   },
   {
-   "id": "p19",
+   "id": "p16",
+   "title": "2026년 세종시 공영자전거 어울링 이용만족도 조사",
+   "prize": "투썸플레이스 기프티콘 5,000원권(300명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://form.naver.com/response/7crgoVNlsDM"
+  },
+  {
+   "id": "p17",
    "title": "제1회 골프저널 골프 기어 어워즈 설문조사",
    "prize": "4인 라운드권(1명)·가누다 베개(2명)·골프공 1더즌(10명)·유기농 화장품 세트(10명)·볼라이너(7명)",
    "due": "2026-12-31",
    "url": "https://form.naver.com/response/52EcnES4V0x"
   },
   {
-   "id": "p20",
+   "id": "p18",
    "title": "2026년 청년 문화공간(대학본부 앞 녹지공간) 이용 만족도 조사",
    "prize": "커피 쿠폰(40명 추첨)",
    "due": "2026-12-31",
    "url": "https://form.naver.com/response/D25PZOD6WD3"
   },
   {
-   "id": "p21",
+   "id": "p19",
    "title": "국민추천제 홍보문구 만들기 이벤트 — 첫 문장 공모",
    "prize": "커피 쿠폰 1만원 상당(165명)+최우수 2점 10만원·우수 3점 5만원",
    "due": "2026-12-31",
    "url": "https://form.naver.com/response/8KdmBcTRjYg"
   },
   {
-   "id": "p22",
+   "id": "p20",
    "title": "공공자전거 ‘광명이’ 이용실태 및 시민 만족도 조사",
    "prize": "모바일 커피 쿠폰(50명 추첨)",
    "due": "2026-12-31",
    "url": "https://form.naver.com/response/CYkx3TaltTQ"
   },
   {
-   "id": "p23",
+   "id": "p21",
+   "title": "2027년 강원경찰 치안정책 설문조사",
+   "prize": "핸드드립 커피 세트(100명)·핸드크림 세트(50명) 추첨",
+   "due": "2026-12-31",
+   "url": "https://form.naver.com/response/H69l5mOb43U"
+  },
+  {
+   "id": "p22",
    "title": "2026년 군산시 공식 홍보채널 이용 만족도 조사",
    "prize": "CJ상품권 1만 원권(100명 추첨)",
    "due": "2026-12-31",
    "url": "https://form.naver.com/response/K2yehtXILkv"
   },
   {
-   "id": "p24",
+   "id": "p23",
    "title": "행복한 교육 2026 겨울호 빈칸 퀴즈",
    "prize": "모바일 상품권(추첨)",
    "due": "2026-12-31",
    "url": "https://happyedu.moe.go.kr/happy/happyEventPopup.do?nttId=44319"
   },
   {
-   "id": "p25",
+   "id": "p24",
    "title": "12월 〈사랑의열매〉 웹진 이모지 퀴즈",
    "prize": "커피 기프티콘(5명 추첨)",
    "due": "2026-12-31",
    "url": "https://nanumnews.or.kr/event/event.html"
   },
   {
-   "id": "p26",
+   "id": "p25",
    "title": "ACE 미국AI TOP6 Plus 초성 퀴즈 이벤트",
    "prize": "투썸플레이스 망고생 케이크(50명)·애플망고주스R+아메리카노R(50명) 추첨",
    "due": "2026-12-31",
    "url": "https://www.aceetf.co.kr/cs/notice/7544"
   },
   {
-   "id": "p27",
+   "id": "p26",
    "title": "2026년 〈TS 매거진〉 겨울호 ‘오늘도 무사고’ 안전수칙 퀴즈 이벤트",
    "prize": "TS 여행용 파우치(50명 추첨) [실물·확인필요]",
    "due": "2026-12-31",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg/viewform"
   },
   {
-   "id": "p28",
+   "id": "p27",
    "title": "‘한박웃음’ 2026년 12월호 참여 행사 — 소식지 읽고, 정답 맞히기",
    "prize": "네이버페이 포인트 5,000원권(20명 추첨)",
    "due": "2026-12-31",
    "url": "https://forms.gle/dsXzNS5kdazQ4SbJ7"
   },
   {
-   "id": "p29",
+   "id": "p28",
    "title": "‘한박웃음’ 2026년 12월호 참여 행사 — 뒤집어라, 이달의 장면",
    "prize": "메가MGC커피 모바일 금액권 3,000원(20명 추첨)",
    "due": "2026-12-31",
    "url": "https://forms.gle/oh439xrLYqgJxYjX8"
   },
   {
-   "id": "p30",
+   "id": "p29",
    "title": "B world 리뉴얼 기념 경품 이벤트",
    "prize": "맥북 에어 M5(1명)·다이슨 에어랩(2명)·네이버페이 5만원(30명)·배달의민족 3만원(73명)",
    "due": "2026-12-31",
    "url": "https://www.bworld.co.kr/benefit/event/bworld-renewal-entry"
   },
   {
-   "id": "p31",
+   "id": "p30",
    "title": "NH pay x 박지훈 광고 온에어 이벤트",
    "prize": "iPhone DUO(1명)·LG 스탠바이미2 MAX(1명)·닌텐도 스위치2(1명)·마샬 윌렌2 스피커(20명)",
    "due": "2026-12-31",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfD_CT6qC_Bewk5l645Jtpifw--p1A8DgnCJ0_UgxbDkViq6g/viewform"
   },
   {
-   "id": "p32",
+   "id": "p31",
    "title": "🐧 어쩌다 펭귄 🐧 로지텍 LIFT 선물받기 이벤트",
    "prize": "로지텍 버티컬 마우스 LIFT(30명 추첨) [실물·확인필요]",
    "due": "2026-12-31",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdEwKFGSXiJyXzd8LtNxQbs9AMxVdlVvJldF2MKD3a02LbhGQ/viewform"
   },
   {
-   "id": "p33",
+   "id": "p32",
    "title": "칼로리바란스 황금밸런스 이벤트 2차",
    "prize": "칼로리바란스 치즈 76g·칼바 틴케이스(50명 추첨)",
    "due": "2026-12-31",
    "url": "https://promotion.ht.co.kr/?eventPk=28"
   },
   {
-   "id": "p34",
+   "id": "p33",
    "title": "2028 G20 정상회의 인천 유치 응원 서명",
    "prize": "신세계·이마트 상품권 3만 원권(20명)·메가MGC커피 아메리카노(200명)",
    "due": "2026-12-31",
    "url": "https://campaign.daum-kg.net/2028g20incheon/m/index.html"
+  },
+  {
+   "id": "p34",
+   "title": "웹진 《흙사랑 물사랑》 11+12월호 독자 퀴즈 이벤트",
+   "prize": "배달의민족 5만원권(2명)·투썸플레이스 5천원권(20명) 추첨",
+   "due": "2026-12-31",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdUftMmmyKYg91gt0LIFfMqTEkKqSernbE6g6I6WUxpnVBu0Q/viewform"
   },
   {
    "id": "p35",
@@ -976,300 +596,293 @@
   },
   {
    "id": "p39",
-   "title": "2026 「도솔문예」 만족도 조사",
-   "prize": "스타벅스 상품권(추첨)",
-   "due": "2026-12-31",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSexuBCUnYN9k86AIirGvL9xnhHRAi97ikSKy_GzS3FsxVndbw/viewform"
-  },
-  {
-   "id": "p40",
    "title": "오후가 되면 떠오르는 버터링&사브레 사연공모 이벤트",
    "prize": "사브레 252g 1BOX(10명)·버터링 194g 1BOX(10명)",
    "due": "2026-12-31",
    "url": "https://form.naver.com/response/3ZsjIwArV5r"
   },
   {
-   "id": "p41",
+   "id": "p40",
    "title": "웹진 「건강한 사람들의 건강한 이야기」 4분기 낱말 퀴즈",
    "prize": "모바일 백화점 상품권 5만 원권·넬보스코 쿠키 3종 세트·GS 모바일 상품권 5천 원권(추첨)",
    "due": "2026-12-31",
    "url": "https://www.vegemil.co.kr/webzine/Q4_2026/event/2"
   },
   {
-   "id": "p42",
-   "title": "2026년 부산항만공사 홈페이지 만족도 조사",
-   "prize": "모바일 커피 쿠폰(20명 추첨)",
-   "due": "2026-12-31",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQHo_4l-rV6SpZt-csTup9-B1n0EzGGYa05wWwxgY1FrVbdw/viewform"
-  },
-  {
-   "id": "p43",
+   "id": "p41",
    "title": "뉴스룸 가로세로 낱말 퍼즐 이벤트",
    "prize": "해피콘 상품권 1만 원 10명·2만 원 5명·해피 폭탄 패키지 3명",
    "due": "2026-12-31",
    "url": "https://www.smdnewsroom.co.kr/spc-event-2026-1210/"
   },
   {
-   "id": "p44",
+   "id": "p42",
    "title": "통일플러스센터 홈페이지 2026년도 만족도 설문조사",
    "prize": "스타벅스 아메리카노(Tall) 모바일 상품권(50명 추첨)",
    "due": "2026-12-31",
    "url": "https://form.naver.com/response/59eD6Nhi0bG"
   },
   {
-   "id": "p45",
+   "id": "p43",
    "title": "〈TS매거진〉 2026년 하반기 만족도 조사",
    "prize": "커피 교환권(50명 추첨)",
    "due": "2026-12-31",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSesO5I65gNsFNRFlwjDeIJex6XRyUXTjP3SfHuaXVx3AmhFxA/viewform"
   },
   {
-   "id": "p46",
+   "id": "p44",
+   "title": "수산정보업무포털 서비스 품질 향상 설문",
+   "prize": "모바일 기프티콘(20명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://ext.fips.go.kr/common/popup/f_questionPopup.jsp"
+  },
+  {
+   "id": "p45",
    "title": "2026 외교부 공공데이터 대국민 수요조사",
    "prize": "모바일 기프티콘 1만원 상당(50명)",
    "due": "2026-12-31",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScQ2TeN1-daJUhCVi9Ss4c9gDHqPTRHJ9nSBr27vkIeovv18g/viewform"
   },
   {
-   "id": "p47",
-   "title": "2026년 에어코리아 고객만족도 조사",
-   "prize": "GS25 모바일 금액권 5,000원권(200명)",
-   "due": "2026-12-31",
-   "url": "https://www.airkorea.or.kr/web/eventPopup"
-  },
-  {
-   "id": "p48",
+   "id": "p46",
    "title": "월간 통상 2026년 12월호 낱말 퍼즐·객관식 퀴즈",
    "prize": "커피 기프티콘(10명)",
    "due": "2026-12-31",
    "url": "https://forms.gle/XLTfK7MViU1tvqmx5"
   },
   {
-   "id": "p49",
+   "id": "p47",
    "title": "〈국가정상화 프로젝트〉 캠페인 영상 만족도 조사",
    "prize": "장보기 1만원(5명)·문화 5천원(20명)·편의점 2천원(175명)",
    "due": "2026-12-31",
    "url": "https://form.naver.com/response/ELzF1DEjgGU"
   },
   {
-   "id": "p50",
-   "title": "2026 「도솔문예」 독자 이벤트",
-   "prize": "디지털온누리 상품권(추첨)",
-   "due": "2026-12-31",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdHuCcLgSTkKvRSJ5lzAMUscSWFkUpDJjixeHmghsBNPS8JWw/viewform"
-  },
-  {
-   "id": "p51",
+   "id": "p48",
    "title": "2026년 영화의전당 고객만족도조사(영화)",
    "prize": "영화 관람권 1인 2매(10명 추첨)",
    "due": "2026-12-31",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMjzmL66Z3vO3APTSeDnKCiEl3rDqbVsMhW_eD1CnYf5o5SQ/viewform"
   },
   {
-   "id": "p52",
+   "id": "p49",
    "title": "2026년 영화의전당 고객만족도조사(공연)",
    "prize": "영화 관람권 1인 2매(10명 추첨)",
    "due": "2026-12-31",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgcLGkQFIB6QqM_PeHbMbJ-g0GcEgwdug7zZ8LlI04kPlBEg/viewform"
   },
   {
-   "id": "p53",
+   "id": "p50",
    "title": "글로벌 게임산업 트렌드 Vol.79 만족도 조사",
    "prize": "배달의민족 2만원권(20명)·KOCCA LED 키캡 키링(10명) 추첨 [실물·확인필요]",
    "due": "2026-12-31",
    "url": "https://kocca.kr/global/2026_9+10/survey.html"
   },
   {
-   "id": "p54",
+   "id": "p51",
+   "title": "제주관광공사 연구조사 보고서에 대한 만족도 조사",
+   "prize": "네이버페이 포인트 1만원권(300명 추첨)",
+   "due": "2026-12-31",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeHKSbxKjcdCf2s5UIxBi5b5FTiA30epXVzxa7X8l-MZTXGSg/viewform"
+  },
+  {
+   "id": "p52",
    "title": "서울, 모두를 위한 기본교육 퀴즈·정책 체험 이벤트",
    "prize": "치킨·케이크·피자(45명) + 커피·디저트 세트(450명)",
    "due": "2026-12-31",
    "url": "https://campaign.daum-kg.net/edu4all/"
   },
   {
-   "id": "p55",
+   "id": "p53",
    "title": "도서관 공간 선호·만족도 조사",
    "prize": "커피 기프티콘(100명) + 성실 응답 10명 추가 혜택",
    "due": "2026-12-31",
    "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=o85MYYNX1k2UsHYT9oR3fn-FMYNMmBtDmLku5-y5A_1UQ0xNVVIyVk1YQkNYVkQzOFhHWUtBSlBOTy4u"
   },
   {
-   "id": "p56",
+   "id": "p54",
    "title": "양극화 완화 정책제안 공모",
    "prize": "문화상품권 2만원 상당(200명 추첨)",
    "due": "2026-12-31",
    "url": "https://form.naver.com/response/Gd9NxO7tNxg"
   },
   {
-   "id": "p57",
+   "id": "p55",
    "title": "오늘밤 서울은? 온라인 캠페인 — 스탬프 투어·오늘밤 서울 사용법·보드게임",
    "prize": "치킨 세트 20명·피자 세트 10명, 커피·편의점 상품권·아이스크림 쿠폰 각 150명 추첨(총 480명)",
    "due": "2026-12-31",
    "url": "https://campaign.daum-kg.net/seoul24open"
   },
   {
-   "id": "p58",
+   "id": "p56",
    "title": "2026년 순천소식지 만족도 설문조사",
    "prize": "1만원 상당 모바일 기프티콘(50명 추첨)",
    "due": "2027-01-01",
    "url": "https://form.naver.com/response/KR6kMKBvSHQ"
   },
   {
-   "id": "p59",
+   "id": "p57",
    "title": "천안흥타령관 캐릭터 이름 짓기 이벤트",
    "prize": "배달상품권 2만 원권(2명)·화제의 토스트 5천 원권(20명)",
    "due": "2027-01-01",
    "url": "https://form.naver.com/response/8CLfitHlb5c"
   },
   {
-   "id": "p60",
+   "id": "p58",
+   "title": "금주의 QUIZ 제385회 — 2027년 대구형 대중교통 요금 할인제 이름은?",
+   "prize": "모바일 상품권 5,000원권(10명 추첨)",
+   "due": "2027-01-03",
+   "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385"
+  },
+  {
+   "id": "p59",
    "title": "지역정보화 152호 초성퀴즈 — 초성퀴즈 풀고 경품 받자",
    "prize": "도미노피자 기프트콘(6명 추첨)",
    "due": "2027-01-03",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSexYEPikhLbbbAys4K_UfFzZ0Aefb_NIMwJ9pQpbVC2iDSvAQ/viewform"
   },
   {
-   "id": "p61",
-   "title": "“이번 크리스마스, 일본 어디로 떠날까?” 〈일본 여행 다이어리〉 새 에피소드 기념 이벤트",
-   "prize": "〈일본 여행 다이어리〉 스페셜 기프트(5명)",
-   "due": "2027-01-03",
-   "url": "https://forms.gle/7z6oGNYLKXnraKER7"
+   "id": "p60",
+   "title": "특수교육 실태조사 데이터 활용 시스템 ‘명칭’ 공모전",
+   "prize": "최우수 상품권 20만원·우수 상품권 5만원",
+   "due": "2027-01-04",
+   "url": "https://sv.nise.go.kr/AAABcA"
   },
   {
-   "id": "p62",
+   "id": "p61",
    "title": "올 겨울, 나에게 필요한 부산처방은? 이벤트",
    "prize": "부산 온기 꾸러미(150명 추첨)",
    "due": "2027-01-05",
    "url": "https://form.naver.com/response/1I1QjQVzdER"
   },
   {
-   "id": "p63",
+   "id": "p62",
    "title": "웹진 「무돌씨의 마르지 않는 샘」 2026년 만족도 조사",
    "prize": "배달의민족 5만원권(10명)·올리브영 1만원권(10명)·커피 쿠폰(200명)",
    "due": "2027-01-05",
    "url": "https://form.naver.com/response/KPHI7f3KADj"
   },
   {
-   "id": "p64",
+   "id": "p63",
    "title": "직장인의 OTT·영화관 트렌드 서베이",
    "prize": "메가MGC커피 아메리카노(HOT) 기프티콘(100명)",
    "due": "2027-01-05",
    "url": "https://smore.im/form/t9C1jqycK8"
   },
   {
-   "id": "p65",
+   "id": "p64",
    "title": "e-소식지 《지질자원사람》·공식 SNS 채널 만족도 조사",
    "prize": "네이버페이 모바일 기프티콘 1만 원권(30명 추첨)",
    "due": "2027-01-08",
    "url": "https://form.naver.com/response/FJ79E5yC8NY"
   },
   {
-   "id": "p66",
+   "id": "p65",
    "title": "2027년 광명시 시민과의 대화 사전 설문조사",
    "prize": "커피 쿠폰(50명)",
    "due": "2027-01-08",
    "url": "https://form.naver.com/response/j36IRASjSb"
   },
   {
-   "id": "p67",
+   "id": "p66",
    "title": "신제품 멀티 스프레이 출시 기념 퀴즈 이벤트",
    "prize": "스타벅스 상품권 5만 원(3명)·3만 원(5명) + 멀티 스프레이(100명)",
    "due": "2027-01-08",
    "url": "https://form.naver.com/response/APdqZKtiNhC"
   },
   {
-   "id": "p68",
+   "id": "p67",
    "title": "사보 「녹녹, 자연을 두드리다」 만족도 평가",
    "prize": "투썸플레이스 아메리카노(20명)",
    "due": "2027-01-08",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform"
   },
   {
-   "id": "p69",
-   "title": "[AI 캠퍼스 이벤트] 프로그래머스와 역량(羊) 키우기",
-   "prize": "배달의민족 5만원권(3명)·투썸 아메리카노(10명)·취업 포트폴리오 가이드(전원)",
-   "due": "2027-01-10",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLScaT_mHxue-dUsG5zFV1b34nrAZHP5shSD8Sxtz64C3DDU-IA/viewform"
-  },
-  {
-   "id": "p70",
+   "id": "p68",
    "title": "겨울독서 이벤트 — 숨겨진 비밀 암호를 찾아라!",
    "prize": "도미노 포테이토피자+콜라(10명)·투썸 스트로베리 초코 생크림(5명)·스타벅스 카페라떼(20명)",
    "due": "2027-01-10",
    "url": "https://www.kyowonedu.com/KEP/EVT/2026/WINTERCODE.jsp"
   },
   {
-   "id": "p71",
+   "id": "p69",
    "title": "용산구소식 2027년 1월호 다른 그림 찾기 — 동빙고어린이영어도서관",
    "prize": "기프티콘(정답자 10명 추첨)",
    "due": "2027-01-12",
    "url": "https://www.yongsannews.com/vol603/sub16.html"
   },
   {
-   "id": "p72",
+   "id": "p70",
    "title": "요즘말 능력고사 1탄, 나는 몇 점?",
    "prize": "커피 쿠폰(추첨)",
    "due": "2027-01-15",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdiSTxQnnhkIXU3uq_OpbLplxnTb5DFetv1thHoOKIOplbnXQ/viewform"
   },
   {
-   "id": "p73",
+   "id": "p71",
    "title": "웹진 2026 Vol.442 겨울호 — 독립 타임라인을 맞혀라!",
    "prize": "커피 기프티콘(10명 추첨)",
    "due": "2027-01-22",
    "url": "https://form.naver.com/response/JF5JNqldAvq"
   },
   {
-   "id": "p74",
+   "id": "p72",
    "title": "「인천의정소식」166호 독자 설문조사",
    "prize": "커피 기프티콘(6명 추첨)",
    "due": "2027-01-30",
    "url": "https://www.icouncil.go.kr/main/vote/voteApplyForm.do?pgno=1&vote_seq=100"
   },
   {
-   "id": "p75",
+   "id": "p73",
    "title": "「인천의정소식」166호 독자 이벤트 — 의회 속 숨은 공간 찾기",
    "prize": "커피 기프티콘(6명 추첨)",
    "due": "2027-01-30",
    "url": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80"
   },
   {
-   "id": "p76",
+   "id": "p74",
    "title": "〈FOR YOU+〉 겨울호 퀴즈 이벤트",
    "prize": "커피 기프티콘(10명)",
    "due": "2027-01-31",
    "url": "https://form.naver.com/response/KhUm4JnbYck"
   },
   {
-   "id": "p77",
+   "id": "p75",
    "title": "〈FOR YOU+〉 겨울호 독자 후기 이벤트",
    "prize": "교보문고 기프트카드 2만원권(3명)",
    "due": "2027-01-31",
    "url": "https://form.naver.com/response/9UKdjnOpvcP"
   },
   {
-   "id": "p78",
+   "id": "p76",
    "title": "유틸픽 오픈 기념 커피 기프티콘 추첨 이벤트",
    "prize": "커피 기프티콘(추첨)",
    "due": "2027-01-31",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc2dyD9TGRw6r-q5XXY4wgVqrWFwDh3ayo19sPBkJL2U1yWpg/viewform"
   },
   {
-   "id": "p79",
+   "id": "p77",
    "title": "유틸픽 개선 의견 보내고 커피 받기",
    "prize": "커피 기프티콘(추첨)",
    "due": "2027-01-31",
    "url": "https://utilpick.com/events/idea"
   },
   {
-   "id": "p80",
+   "id": "p78",
+   "title": "《바이오세이프티》 27권 6호 바이오 퀴즈 이벤트",
+   "prize": "스타벅스 아메리카노 Tall 교환권(30명 추첨)",
+   "due": "2027-01-31",
+   "url": "https://form.naver.com/response/LKLgrxNgNZs"
+  },
+  {
+   "id": "p79",
    "title": "2026 생물지기 겨울호 이모지 퀴즈",
    "prize": "컬쳐랜드 전국편의점금액권 2만원권(15명)",
    "due": "2027-02-26",
    "url": "https://ehistory.cafe24.com/wp/bio202612/"
   },
   {
-   "id": "p81",
+   "id": "p80",
    "title": "웹진 〈프러포즈〉 2026 겨울호 퀴즈&독자 후기",
    "prize": "스타벅스 커피 세트(10명 추첨)",
    "due": "2027-02-26",
@@ -1280,31 +893,31 @@
   "npaycoin": {
    "url": "https://npaycoin.hkrinfo.pe.kr",
    "status": "ok",
-   "items": 57,
-   "message": "today=2026-12-28 items=57 (recent 7 days once>=10원 포함)",
-   "checked_at": "2026-12-28T15:37:26+09:00"
+   "items": 20,
+   "message": "today=2026-12-29 items=20 (recent 7 days once>=10원 포함)",
+   "checked_at": "2026-12-29T13:26:32+09:00"
   },
   "daps_rss": {
    "url": "https://daps.vuedot.co.kr/rss.xml",
    "status": "ok",
-   "items": 35,
-   "message": "confirmed=35 feeds=16 unconfirmed_skipped=5",
-   "checked_at": "2026-12-28T15:37:26+09:00",
+   "items": 23,
+   "message": "confirmed=23 feeds=15 unconfirmed_skipped=2",
+   "checked_at": "2026-12-29T13:26:32+09:00",
    "combined_with": "daps"
   },
   "quizday": {
    "url": "https://quiz.jjyu.co.kr/quiz/ok-cashbag/",
-   "status": "ok",
-   "items": 1,
-   "message": "ok_quiz=1 today_links=1; cross_check=match",
-   "checked_at": "2026-12-28T15:37:26+09:00"
+   "status": "empty",
+   "items": 0,
+   "message": "no OK quiz published for today yet (today_links=0)",
+   "checked_at": "2026-12-29T13:26:32+09:00"
   },
   "silsuryung": {
    "url": "https://silsuryung.com/events",
    "status": "ok",
-   "items": 81,
-   "message": "ongoing=81 expired_skipped=1 total_parsed=82",
-   "checked_at": "2026-12-28T15:37:26+09:00"
+   "items": 80,
+   "message": "ongoing=80 expired_skipped=0 total_parsed=80",
+   "checked_at": "2026-12-29T13:26:32+09:00"
   }
  }
 }
